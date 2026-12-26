@@ -1,0 +1,8 @@
+/* MoveAround: the train crosses the desert next to the assistant. Close rows, as in a timetable. */
+:root { --accent: #0b6a6d; --accent-ink: #0b6a6d; --hero: #0b6a6d; --hero-ink: #fff; --sky-ink: #0a2150; --hover: #12357a; --shade: linear-gradient(100deg, rgb(234 243 242 / .85) 15%, transparent 48%); --view: 0 100%; --view-small: 55% 100%; }
+.group { gap: 0; }
+.group h3 { margin-bottom: .75rem; }
+.offer { border-width: 0 0 1px; border-radius: 0; }
+.offer:nth-of-type(odd) { background: #f2f6f6; }
+.offer > * { padding-block: .9rem; }
+.lead, .price { font-size: 1.125rem; }

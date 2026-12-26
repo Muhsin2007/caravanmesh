@@ -1,0 +1,959 @@
+{
+  "schema_version": "1.0",
+  "provider": {
+    "id": "experiences",
+    "name": "Local Experiences",
+    "city": "Bukhara",
+    "about": "Local Experiences is a fictional company made for a demo. It lists guided walks, home dinners and craft classes in Tashkent, Samarkand and Bukhara."
+  },
+  "valid_from": "2027-01-01",
+  "valid_to": "2027-12-31",
+  "policy": {
+    "meeting": "The meeting point is listed with each offer. Please come 10 minutes early.",
+    "cancellation": "Free up to 24 hours before the start. After that you pay the full price.",
+    "children": "Children count as guests. Children under 6 join walks for free.",
+    "what_to_wear": "Cover shoulders and knees at religious sites, and wear shoes for walking.",
+    "payment": "This is a demo, so you can't book or pay for anything here."
+  },
+  "offers": [
+    {
+      "offer_id": "LE-TAS-OLDCITY",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "tour",
+      "title": "Old City and Chorsu bazaar walk",
+      "city": "Tashkent",
+      "meeting_point": "Chorsu metro station, main exit",
+      "level": "mid-range",
+      "price": {
+        "amount": 18,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 10,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:30",
+          "14:00"
+        ]
+      },
+      "duration_min": 180,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "history",
+        "food",
+        "walking"
+      ],
+      "terms": "Entrance tickets included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-TAS-OLDCITY",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-TAS-DINNER",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "food",
+      "title": "Dinner with a Tashkent family",
+      "city": "Tashkent",
+      "meeting_point": "Your hotel lobby",
+      "level": "mid-range",
+      "price": {
+        "amount": 22,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "19:00"
+        ]
+      },
+      "duration_min": 120,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "food",
+        "home visit"
+      ],
+      "terms": "Food and tea included. Tell the host about allergies before you book. Free cancellation up to 24 hours before.",
+      "source_url": "./#LE-TAS-DINNER",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-TAS-METRO",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "tour",
+      "title": "Metro stations art walk",
+      "city": "Tashkent",
+      "meeting_point": "Amir Temur Square",
+      "level": "budget",
+      "price": {
+        "amount": 12,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 12,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "10:00",
+          "15:00"
+        ]
+      },
+      "duration_min": 120,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "art",
+        "architecture",
+        "history"
+      ],
+      "terms": "Entrance tickets included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-TAS-METRO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-TAS-PLOV",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "food",
+      "title": "Plov lunch in a courtyard kitchen",
+      "city": "Tashkent",
+      "meeting_point": "Chorsu metro station, main exit",
+      "level": "budget",
+      "price": {
+        "amount": 14,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 12,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "12:30"
+        ]
+      },
+      "duration_min": 90,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "food"
+      ],
+      "terms": "Food and tea included. Tell the host about allergies before you book. Free cancellation up to 24 hours before.",
+      "source_url": "./#LE-TAS-PLOV",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-TAS-BREAD",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "workshop",
+      "title": "Bread baking in a clay oven",
+      "city": "Tashkent",
+      "meeting_point": "Old City, by the Khast-Imam square",
+      "level": "mid-range",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "tue",
+          "thu",
+          "sat"
+        ],
+        "starts": [
+          "11:00",
+          "16:00"
+        ]
+      },
+      "duration_min": 120,
+      "languages": [
+        "ru",
+        "uz",
+        "en"
+      ],
+      "tags": [
+        "crafts",
+        "food"
+      ],
+      "terms": "Materials included, and you keep what you make. Free cancellation up to 24 hours before.",
+      "source_url": "./#LE-TAS-BREAD",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-TAS-EVENING",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "tour",
+      "title": "Evening walk through the lit squares",
+      "city": "Tashkent",
+      "meeting_point": "Independence Square, north side",
+      "level": "budget",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 12,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "18:30"
+        ]
+      },
+      "duration_min": 90,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "architecture",
+        "walking"
+      ],
+      "terms": "Entrance tickets included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-TAS-EVENING",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-TAS-GUIDE",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "guide",
+      "title": "Private guide for half a day in Tashkent",
+      "city": "Tashkent",
+      "meeting_point": "Your hotel lobby",
+      "level": "upscale",
+      "price": {
+        "amount": 75,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:00",
+          "14:00"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "fr",
+        "de"
+      ],
+      "tags": [
+        "history",
+        "architecture",
+        "private guide"
+      ],
+      "terms": "Price for the whole group. Entrance tickets not included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-TAS-GUIDE",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-SAM-REGISTAN",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "tour",
+      "title": "Registan and Bibi-Khanym with a historian",
+      "city": "Samarkand",
+      "meeting_point": "Registan ticket office",
+      "level": "mid-range",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 10,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:00",
+          "14:30"
+        ]
+      },
+      "duration_min": 180,
+      "languages": [
+        "en",
+        "ru",
+        "uz",
+        "fr"
+      ],
+      "tags": [
+        "history",
+        "architecture"
+      ],
+      "terms": "Entrance tickets included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-SAM-REGISTAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-SAM-DINNER",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "food",
+      "title": "Dinner in a Samarkand home",
+      "city": "Samarkand",
+      "meeting_point": "Your hotel lobby",
+      "level": "mid-range",
+      "price": {
+        "amount": 22,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "19:00"
+        ]
+      },
+      "duration_min": 120,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "food",
+        "home visit"
+      ],
+      "terms": "Food and tea included. Tell the host about allergies before you book. Free cancellation up to 24 hours before.",
+      "source_url": "./#LE-SAM-DINNER",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-SAM-SHAHIZINDA",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "tour",
+      "title": "Shah-i-Zinda and Gur-e-Amir tour",
+      "city": "Samarkand",
+      "meeting_point": "Shah-i-Zinda main gate",
+      "level": "mid-range",
+      "price": {
+        "amount": 17,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 10,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "10:00",
+          "15:30"
+        ]
+      },
+      "duration_min": 150,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "history",
+        "architecture"
+      ],
+      "terms": "Entrance tickets included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-SAM-SHAHIZINDA",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-SAM-BAZAAR",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "food",
+      "title": "Siab bazaar tasting walk",
+      "city": "Samarkand",
+      "meeting_point": "Bibi-Khanym Mosque, bazaar side",
+      "level": "budget",
+      "price": {
+        "amount": 16,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 10,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:30"
+        ]
+      },
+      "duration_min": 120,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "food",
+        "walking"
+      ],
+      "terms": "Food and tea included. Tell the host about allergies before you book. Free cancellation up to 24 hours before.",
+      "source_url": "./#LE-SAM-BAZAAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-SAM-PAPER",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "workshop",
+      "title": "Mulberry paper workshop in Konigil",
+      "city": "Samarkand",
+      "meeting_point": "Your hotel lobby",
+      "level": "mid-range",
+      "price": {
+        "amount": 24,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "10:30",
+          "14:00"
+        ]
+      },
+      "duration_min": 150,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "crafts"
+      ],
+      "terms": "Materials included, and you keep what you make. Free cancellation up to 24 hours before.",
+      "source_url": "./#LE-SAM-PAPER",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-SAM-OBSERVATORY",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "tour",
+      "title": "Ulugh Beg Observatory with an astronomy guide",
+      "city": "Samarkand",
+      "meeting_point": "Observatory entrance",
+      "level": "budget",
+      "price": {
+        "amount": 14,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 12,
+      "schedule": {
+        "days": [
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "11:00",
+          "16:00"
+        ]
+      },
+      "duration_min": 120,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "history"
+      ],
+      "terms": "Entrance tickets included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-SAM-OBSERVATORY",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-SAM-GUIDE",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "guide",
+      "title": "Private guide for half a day in Samarkand",
+      "city": "Samarkand",
+      "meeting_point": "Your hotel lobby",
+      "level": "upscale",
+      "price": {
+        "amount": 80,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:00",
+          "14:00"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "fr",
+        "de"
+      ],
+      "tags": [
+        "history",
+        "architecture",
+        "private guide"
+      ],
+      "terms": "Price for the whole group. Entrance tickets not included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-SAM-GUIDE",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-BUK-OLDTOWN",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "tour",
+      "title": "Ark, Kalyan minaret and trading domes walk",
+      "city": "Bukhara",
+      "meeting_point": "Ark Fortress main gate",
+      "level": "mid-range",
+      "price": {
+        "amount": 18,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 10,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:30",
+          "15:00"
+        ]
+      },
+      "duration_min": 180,
+      "languages": [
+        "en",
+        "ru",
+        "uz",
+        "fr"
+      ],
+      "tags": [
+        "history",
+        "architecture"
+      ],
+      "terms": "Entrance tickets included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-BUK-OLDTOWN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-BUK-COOKING",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "food",
+      "title": "Cook Bukharan plov with a host family",
+      "city": "Bukhara",
+      "meeting_point": "Lyabi-Hauz, by the pool",
+      "level": "mid-range",
+      "price": {
+        "amount": 26,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "12:00",
+          "17:30"
+        ]
+      },
+      "duration_min": 150,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "food",
+        "home visit"
+      ],
+      "terms": "Food and tea included. Tell the host about allergies before you book. Free cancellation up to 24 hours before.",
+      "source_url": "./#LE-BUK-COOKING",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-BUK-STORIES",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "tour",
+      "title": "Evening walk around Lyabi-Hauz",
+      "city": "Bukhara",
+      "meeting_point": "Lyabi-Hauz, by the pool",
+      "level": "budget",
+      "price": {
+        "amount": 11,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 12,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "18:00"
+        ]
+      },
+      "duration_min": 90,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "history",
+        "walking"
+      ],
+      "terms": "Entrance tickets included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-BUK-STORIES",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-BUK-TEA",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "food",
+      "title": "Spice tea tasting in a caravanserai",
+      "city": "Bukhara",
+      "meeting_point": "Trading Domes, by the first dome",
+      "level": "budget",
+      "price": {
+        "amount": 12,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 10,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "11:30",
+          "16:30"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "food",
+        "history"
+      ],
+      "terms": "Food and tea included. Tell the host about allergies before you book. Free cancellation up to 24 hours before.",
+      "source_url": "./#LE-BUK-TEA",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-BUK-EMBROIDERY",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "workshop",
+      "title": "Gold embroidery class",
+      "city": "Bukhara",
+      "meeting_point": "Lyabi-Hauz, by the pool",
+      "level": "mid-range",
+      "price": {
+        "amount": 25,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 6,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "starts": [
+          "11:00",
+          "15:00"
+        ]
+      },
+      "duration_min": 120,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "crafts",
+        "art"
+      ],
+      "terms": "Materials included, and you keep what you make. Free cancellation up to 24 hours before.",
+      "source_url": "./#LE-BUK-EMBROIDERY",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-BUK-PALACE",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "tour",
+      "title": "Sitorai Mohi-Hosa summer palace trip",
+      "city": "Bukhara",
+      "meeting_point": "Your hotel lobby",
+      "level": "mid-range",
+      "price": {
+        "amount": 21,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "10:00",
+          "14:30"
+        ]
+      },
+      "duration_min": 150,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "history",
+        "architecture"
+      ],
+      "terms": "Entrance tickets included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-BUK-PALACE",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "LE-BUK-GUIDE",
+      "provider": "experiences",
+      "category": "experience",
+      "kind": "guide",
+      "title": "Private guide for half a day in Bukhara",
+      "city": "Bukhara",
+      "meeting_point": "Your hotel lobby",
+      "level": "upscale",
+      "price": {
+        "amount": 70,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:00",
+          "14:00"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "fr",
+        "de"
+      ],
+      "tags": [
+        "history",
+        "architecture",
+        "private guide"
+      ],
+      "terms": "Price for the whole group. Entrance tickets not included. Free cancellation up to 24 hours before the start.",
+      "source_url": "./#LE-BUK-GUIDE",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "caravanmesh_experiences",
+      "front_man": "experiences_assistant",
+      "aliases": [
+        "caravanmesh_experiences",
+        "experiences_assistant"
+      ],
+      "url": "caravanmesh_experiences"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

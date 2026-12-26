@@ -1,0 +1,16 @@
+{
+  "name": "caravanmesh",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "serve": "node scripts/serve.mjs",
+    "release": "node scripts/release.mjs",
+    "release:local": "node scripts/release.mjs --local",
+    "preview": "node scripts/preview.mjs",
+    "proxy": "wrangler dev --config proxy/wrangler.jsonc --var ADDRESSES:local"
+  }
+}

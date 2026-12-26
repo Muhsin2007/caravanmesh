@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MoveAround: trains, cars and transfers in Uzbekistan (demo)</title>
+  <meta name="description" content="A demo catalog of trains, private cars and transfers in Tashkent, Samarkand and Bukhara, with an assistant that searches it.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assistant.css">
+  <link rel="stylesheet" href="look.css">
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalog-heading">Skip to the catalog</a>
+  <main>
+    <header class="hero">
+      <h1>MoveAround</h1>
+      <p>Trains between Tashkent, Samarkand and Bukhara, and a car to your door.</p>
+    </header>
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <div id="agent-app">
+        <div class="panel desk-chat">
+          <h2 id="assistant-heading">Where do you need to get to?</h2>
+          <div data-ns-slot="header"></div>
+          <p id="assistant-status" role="status">Loading the assistant… You can look through the list below in the meantime.</p>
+          <div data-ns-slot="chat"></div>
+          <p class="assistant-note">Your messages and the data on this page go to the AI provider you choose in the settings.</p>
+        </div>
+        <div class="panel desk-settings" data-ns-slot="settings"></div>
+        <details class="panel" id="agent-details">
+          <summary>How this assistant works</summary>
+          <div data-ns-slot="agents"></div>
+        </details>
+      </div>
+    </section>
+    <section class="page" aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading">Trains and cars</h2>
+      <p class="demo">This is a demo with made-up prices. Booking and payment are not available.</p>
+      <p id="offer-note" role="status"></p>
+      <nav id="jump" aria-label="Parts of the catalog" hidden></nav>
+      <div id="catalog">Loading the catalog…</div>
+    </section>
+    <figure class="wide-photo">
+      <img src="assets/photo.webp" width="2000" height="1000" alt="The sun rising over the steppe" loading="lazy">
+      <figcaption>The steppe at sunrise, Uzbekistan. Photo by Chi Lok TSANG on Unsplash.</figcaption>
+    </figure>
+    <div class="company">
+      <div class="picture">
+        <img class="object" src="assets/object.webp" width="859" height="561" alt="">
+      </div>
+      <section class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About MoveAround</h2>
+        <p>We get you from one city to the next, and from the station or the airport to your hotel.</p>
+        <dl>
+          <div><dt>City</dt><dd>Tashkent</dd></div>
+          <div><dt>Services</dt><dd>Trains between cities, private cars, transfers inside a city</dd></div>
+          <div><dt>Status</dt><dd>MoveAround is a fictional company made for a demo. The cities are real, but the trains, cars, times, prices and terms are made up.</dd></div>
+        </dl>
+      </section>
+      <section class="panel terms" aria-labelledby="policy-heading">
+        <h2 id="policy-heading">Before you book</h2>
+        <dl id="policy"><div><dt>Loading…</dt><dd>The terms load together with the list above.</dd></div></dl>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

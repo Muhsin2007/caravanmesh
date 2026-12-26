@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "caravanmesh_staylocal",
+      "front_man": "staylocal_assistant",
+      "aliases": [
+        "caravanmesh_staylocal",
+        "staylocal_assistant"
+      ],
+      "url": "caravanmesh_staylocal"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "brand": "StayLocal Assistant",
+  "networks": [
+    {
+      "name": "caravanmesh_staylocal",
+      "front_man": "staylocal_assistant",
+      "hocon": "./caravanmesh_staylocal.network.json",
+      "description": "Compares StayLocal's demo hotels in Tashkent, Samarkand and Bukhara for your dates.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Which hotels do you have in Samarkand for two people, 16 to 18 March 2027?",
+        "Compare mid-range stays in Tashkent on 15 March and Bukhara on 18 March 2027 for two.",
+        "What are your cancellation and check-in rules?",
+        "Book the cheapest room in Bukhara for me."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "caravanmesh_staylocal",
+    "front_man": "staylocal_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0A2150"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "caravanmesh_staylocal",
+        "front_man": "staylocal_assistant",
+        "aliases": [
+          "caravanmesh_staylocal",
+          "staylocal_assistant"
+        ],
+        "url": "caravanmesh_staylocal"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "search_stays",
+      "get_stay_policy"
+    ]
+  }
+}

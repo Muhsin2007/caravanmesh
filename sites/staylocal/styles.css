@@ -1,0 +1,118 @@
+/* The common frame of the four provider sites. Each site has its own copy, because it is
+   an independent site. Colours, titles, the view and the shape of the offers are in look.css. */
+@font-face { font-family: "Instrument Sans"; src: url("assets/fonts/InstrumentSans-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("assets/fonts/InstrumentSans-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+:root {
+  --cobalt: #12357a; --turquoise: #1fa3a3; --glaze: #eaf3f2; --ink: #1b1b1b; --quiet: #55585c; --line: #d9d9d6; --paper: #fff;
+  --accent: var(--cobalt); --accent-ink: var(--cobalt); --hero: var(--glaze); --hero-ink: var(--cobalt);
+  --font-text: "Instrument Sans", "Segoe UI", sans-serif;
+  --font-title: var(--font-text); --title-weight: 700; /* each site sets its own */
+  --side: max(1.25rem, calc((100vw - 76rem) / 2)); --round: .5rem; --corner: .375rem; --gap: clamp(3.5rem, 6vw, 5.5rem);
+  /* The first screen: the ink on its sky, a shade under the words, and the part of the view that a wide and a narrow window show. */
+  --sky-ink: var(--cobalt); --shade: linear-gradient(transparent, transparent); --view: 0 100%; --view-small: 80% 100%;
+  --hover: #0a2150;
+  /* The view is a little lower than the window. --lead is where the assistant's card begins. */
+  --hero-height: clamp(30rem, 76svh, 46rem); --lead: calc(var(--hero-height) - 7rem);
+}
+/* When the visitor writes, the card rises over the view and the chat gets room. */
+:root:has(.ns-msg.user) { --lead: clamp(14rem, 32svh, 18rem); --chat: max(18rem, calc(100svh - var(--lead) - 11rem)); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 var(--font-text); }
+h1, h2, h3, h4, p, ul, dl, dd { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--font-title); font-weight: var(--title-weight); line-height: 1.2; }
+h2 { font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem); }
+h3 { font-size: 1.375rem; }
+h4 { font-size: 1.125rem; line-height: 1.3; }
+ul { list-style: none; }
+a { color: var(--accent-ink); text-underline-offset: .18em; }
+button { font: inherit; cursor: pointer; }
+summary { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 3px; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 5; padding: .6rem 1rem; border-radius: var(--corner); background: #fff; }
+.skip:focus { top: 1rem; }
+
+/* The button. */
+.state button, .assistant-review button, #agent-app #ns-send, .plain a {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 2.875rem; padding: .5rem 1.25rem;
+  border: 1px solid var(--accent-ink); border-radius: var(--corner); background: var(--accent-ink); color: #fff; line-height: 1.25; text-decoration: none; transition: background .2s, border-color .2s;
+}
+:is(.state button, .assistant-review button:not(.assistant-decline), #agent-app #ns-send, .plain a):hover:not(:disabled) { border-color: var(--hover); background: var(--hover); }
+
+/* The first screen: a view from our own model across the window, the name on its sky and the assistant at its foot. */
+.hero { position: relative; height: var(--hero-height); padding: clamp(2.5rem, 9svh, 5.5rem) var(--side) 0; background: var(--shade), url("assets/scene.webp") var(--view) / cover no-repeat, var(--hero); }
+.hero :is(h1, p) { max-width: 34rem; color: var(--sky-ink); }
+.hero h1 { max-width: none; font-size: clamp(2.5rem, 1.6rem + 2.8vw, 4rem); line-height: 1.1; }
+.hero p { margin-top: .75rem; font-size: 1.1875rem; line-height: 1.5; text-wrap: pretty; }
+.assistant { position: relative; margin-top: calc(var(--lead) - var(--hero-height)); padding: 0 var(--side); }
+/* For a visitor who came for one offer, the settings that open above it must not push it away. */
+body:has(.linked, #offer-note:not(:empty)) :is(.hero, .assistant) { overflow-anchor: none; }
+.panel { padding: 1.25rem 1.75rem; border: 1px solid var(--line); border-radius: var(--round); background: #fff; }
+.desk-chat { padding-block: 1.5rem; box-shadow: 0 2px 6px rgb(0 0 0 / .12); }
+.assistant h2 { font-size: 1.375rem; }
+#assistant-status, .assistant-note { color: var(--quiet); font-size: .8125rem; }
+.assistant-note { margin-top: .25rem; }
+
+/* The catalog: a card for each offer. What a traveller compares first stands at the left. */
+.page { padding: var(--gap) var(--side); }
+.demo { margin-top: .5rem; color: var(--quiet); }
+#jump ul { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.5rem; }
+#jump a { display: block; padding: .5rem 1rem; border: 1px solid #9aa3ad; border-radius: var(--corner); background: #fff; color: var(--ink); line-height: 1.25; text-decoration: none; transition: background .2s, color .2s; }
+#jump a:hover { border-color: var(--accent-ink); background: var(--glaze); }
+.group { display: grid; gap: 1rem; margin-top: 3rem; }
+#catalog-heading, .group { scroll-margin-top: 1.5rem; }
+.offer { position: relative; display: grid; grid-template-columns: 13rem minmax(0, 1fr) auto; border: 1px solid var(--line); border-radius: var(--round); background: #fff; scroll-margin: 1rem; transition: border-color .2s; }
+.offer:hover { border-color: #9fb0c0; }
+.offer > * { padding: 1.5rem 1.75rem; }
+.lead { font-weight: 700; font-size: 1.375rem; line-height: 1.25; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+.lead small, .price small { display: block; margin-top: .3rem; color: var(--quiet); font: 400 .875rem/1.35 var(--font-text); }
+.price { text-align: right; font-weight: 700; font-size: 1.25rem; line-height: 1.35; color: var(--accent-ink); }
+.what > * + * { margin-top: .3rem; }
+.meta { color: var(--quiet); font-size: .8125rem; overflow-wrap: anywhere; }
+.offer.linked { outline: 3px solid var(--accent); }
+.offer > .notice { grid-column: 1 / -1; padding-block: .7rem; border-radius: calc(var(--round) - 1px) calc(var(--round) - 1px) 0 0; background: var(--accent-ink); color: #fff; font-weight: 700; }
+#offer-note:not(:empty) { margin-top: 1.25rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--round); background: #fff; }
+.state { margin-top: 1.5rem; }
+.state button { margin-top: .75rem; }
+
+/* A photo from edge to edge, between the catalog and the company. */
+.wide-photo { position: relative; margin: 0; }
+.wide-photo img { display: block; width: 100%; height: clamp(17rem, 38vw, 34rem); object-fit: cover; }
+.wide-photo figcaption { position: absolute; inset: auto 0 0; padding: 4rem var(--side) 1rem; background: linear-gradient(transparent, rgb(8 24 60 / .75) 75%); color: #fff; font-size: .875rem; }
+
+/* The advice, then the company with its own object, and its terms. */
+.advice { padding-top: 0; }
+.advice ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.5rem 3rem; margin-top: clamp(1.5rem, 3vw, 2.5rem); }
+.company { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: end; gap: 2.5rem clamp(2rem, 6vw, 5rem); padding: var(--gap) var(--side); background: var(--hero); color: var(--hero-ink); }
+.picture { position: relative; grid-column: 1; }
+.object { display: block; width: 100%; height: auto; max-height: 26rem; object-fit: contain; object-position: 0 100%; }
+.about { grid-column: 1; }
+.terms { grid-area: 1 / 2 / 3; align-self: center; padding: clamp(1.25rem, 3vw, 2.25rem); color: var(--ink); }
+.company dl { margin-top: 1.25rem; }
+.company dl > div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 0 1rem; padding: .7rem 0; border-top: 1px solid rgb(from currentcolor r g b / .3); }
+.company dt { font-weight: 700; }
+.company section > p { margin-top: 1rem; }
+body:has(.plain) { min-height: 100svh; display: grid; align-items: center; background: url("assets/scene.webp") var(--view) / cover no-repeat fixed; }
+.plain { width: min(40rem, 100% - 2.5rem); margin: 2rem auto; padding: 2.5rem; border-radius: var(--round); background: #fff; }
+.plain h1 { font-size: 2rem; }
+.plain p { margin-top: 1rem; }
+
+@media (max-width: 900px) {
+  :root { --hero-height: clamp(30rem, 72svh, 42rem); }
+  .hero { background-position: 0 0, var(--view-small); }
+  .company { grid-template-columns: minmax(0, 1fr); }
+  .terms { grid-area: auto; }
+  .object { max-height: 18rem; }
+}
+@media (max-width: 640px) {
+  :root { --lead: calc(var(--hero-height) - 9rem); }
+  .hero { padding-top: 2rem; }
+  .hero p { max-width: 20rem; margin-top: .75rem; font-size: 1.125rem; }
+  .panel { padding: 1.25rem; }
+  .offer { grid-template-columns: minmax(0, 1fr) auto; }
+  .offer > * { padding: 1.1rem 1.25rem; }
+  .price { grid-area: 1 / 2; }
+  .linked .price { grid-row: 2; }
+  .what { grid-column: 1 / -1; border-top: 1px solid var(--line); }
+  .company dl > div { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

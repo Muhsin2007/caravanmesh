@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "caravanmesh_airlink",
+      "front_man": "airlink_assistant",
+      "aliases": [
+        "caravanmesh_airlink",
+        "airlink_assistant"
+      ],
+      "url": "caravanmesh_airlink"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

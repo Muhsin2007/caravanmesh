@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "caravanmesh_planner",
+      "front_man": "trip_orchestrator",
+      "aliases": [
+        "caravanmesh_planner",
+        "trip_orchestrator"
+      ],
+      "url": "caravanmesh_planner"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

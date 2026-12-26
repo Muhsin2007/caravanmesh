@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CaravanMesh: plan a trip through Uzbekistan (demo)</title>
+  <meta name="description" content="A demo trip planner for Tashkent, Samarkand and Bukhara. With your permission it asks four travel sites for hotels, trains, flights and tours.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CaravanMesh">
+  <meta property="og:title" content="CaravanMesh: plan a trip through Uzbekistan (demo)">
+  <meta property="og:description" content="Write one message. With your permission, four separate travel sites are asked for hotels, trains, flights and tours.">
+  <meta property="og:url" content="http://127.0.0.1:8080/">
+  <meta property="og:image" content="http://127.0.0.1:8080/assets/link-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A model of Samarkand, Bukhara and Tashkent with a train and a plane.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/YoungSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/InstrumentSans-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assistant.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="trip.css">
+  <link rel="stylesheet" href="scene.css">
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#assistant" data-text="page.skip">Skip to the trip request</a>
+  <header class="hero">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/hero-tall.webp">
+      <img class="hero-picture" src="assets/hero.webp" width="2000" height="1125" alt="" draggable="false">
+    </picture>
+    <nav class="top" aria-label="Sections">
+      <p class="brand"><img src="favicon.svg" width="36" height="36" alt=""> <span data-text="page.name">CaravanMesh</span></p>
+      <a href="#agents-heading" data-text="nav.agents">Travel sites</a>
+      <a href="#trip" data-text="nav.trip">Trip</a>
+      <a href="#budget" data-text="nav.budget">Budget</a>
+      <a href="#connect" data-text="nav.connect">For site owners</a>
+    </nav>
+    <div class="hero-words">
+      <h1 data-text="page.headline">Plan a trip through Uzbekistan</h1>
+      <p data-text="page.phrase">Tell us when you're going and how much you want to spend. We'll ask four travel sites about hotels, trains, flights and tours in Tashkent, Samarkand and Bukhara, then plan each day around what they offer.</p>
+    </div>
+  </header>
+  <main>
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <div id="agent-app">
+        <div class="panel desk-chat">
+          <h2 id="assistant-heading" data-text="page.assistant">Where are you going, and when?</h2>
+          <p id="assistant-hint" data-text="page.hint">For example: Tashkent, Samarkand and Bukhara, 5 days from 15 March, two people, about $1,200.</p>
+          <div data-ns-slot="header"></div>
+          <div data-ns-slot="chat"></div>
+          <p id="assistant-status" role="status" data-text="assistant.connecting">Loading the assistant… If it takes too long, fill in the trip details below. They work without it.</p>
+        </div>
+        <div class="panel desk-settings" data-ns-slot="settings"></div>
+        <p class="facts" data-text="page.note">Your messages go to the AI provider you choose above. We'll ask you before we contact any travel site. The trip itself is saved only in this browser.</p>
+        <section class="desk-agents" aria-labelledby="agents-heading">
+          <h2 id="agents-heading" data-text="page.agents">The travel sites we ask</h2>
+          <p data-text="page.agents_intro">These are four separate websites with their own prices and their own assistants. You can also open any of them and ask there yourself.</p>
+          <ul id="providers"></ul>
+        </section>
+        <details id="agent-log" class="panel">
+          <summary data-text="page.log">Agent log</summary>
+          <p id="log-empty" data-text="page.log_empty">Nothing has been sent yet.</p>
+          <ol id="log-lines"></ol>
+          <div data-ns-slot="agents"></div>
+        </details>
+      </div>
+    </section>
+
+    <section id="trip" aria-labelledby="trip-heading">
+      <h2 id="trip-heading" tabindex="-1" data-text="page.trip">Your trip</h2>
+      <p id="trip-status" role="status">Loading your trip…</p>
+      <ul class="cities">
+        <li class="city-tashkent"><h3 data-text="cities.tashkent">Tashkent</h3><p data-text="cities.tashkent_line">Chorsu bazaar under its turquoise dome, and the TV tower</p></li>
+        <li class="city-samarkand"><h3 data-text="cities.samarkand">Samarkand</h3><p data-text="cities.samarkand_line">The Registan and its three madrasas</p></li>
+        <li class="city-bukhara"><h3 data-text="cities.bukhara">Bukhara</h3><p data-text="cities.bukhara_line">The Kalyan minaret and the old Ark fortress</p></li>
+      </ul>
+      <div class="places">
+        <h3 data-text="photos.title">What these places really look like</h3>
+        <div class="places-grid">
+          <figure class="place-registan"><img src="assets/photo-registan.webp" width="1200" height="900" alt="" loading="lazy"><figcaption data-text="photos.registan">The Registan, Samarkand</figcaption></figure>
+          <figure class="place-bukhara"><img src="assets/photo-bukhara.webp" width="1400" height="800" alt="" loading="lazy"><figcaption data-text="photos.bukhara">The Kalyan minaret and the Mir-i-Arab madrasa, Bukhara</figcaption></figure>
+          <figure class="place-tashkent"><img src="assets/photo-tashkent.webp" width="1200" height="800" alt="" loading="lazy"><figcaption data-text="photos.tashkent">Chorsu bazaar, Tashkent</figcaption></figure>
+          <figure class="place-samarkand"><img src="assets/photo-samarkand.webp" width="900" height="900" alt="" loading="lazy"><figcaption data-text="photos.samarkand">Tilya-Kori, Samarkand</figcaption></figure>
+        </div>
+      </div>
+      <div class="trip-grid">
+        <div class="trip-map">
+          <div id="scene-trip" aria-hidden="true"></div>
+          <div id="day-switch"></div>
+          <p id="day-note"></p>
+        </div>
+        <div class="trip-plan">
+          <details id="trip-details">
+            <summary data-text="page.details">Trip details</summary>
+            <form id="trip-form"></form>
+          </details>
+          <div id="trip-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="budget" aria-labelledby="budget-heading">
+      <h2 id="budget-heading" data-text="page.budget">Budget</h2>
+      <div id="budget-body"></div>
+    </section>
+
+    <section id="connect" aria-labelledby="connect-heading">
+      <div class="connect-words">
+        <h2 id="connect-heading" data-text="page.connect">Do you run a travel site?</h2>
+        <p data-text="page.connect_intro">Planners like this one can get offers from your site too. Your site and your catalog stay yours, and you don't need a server or an account with us.</p>
+        <ol>
+          <li data-text="page.step_1">List what you sell in one catalog file, and write a small agent that answers from it.</li>
+          <li data-text="page.step_2">Run the agentic-web toolkit on it. It's open source, and it makes the files your agent needs.</li>
+          <li data-text="page.step_3">Upload those files next to your pages. Your agent now has a public address.</li>
+          <li data-text="page.step_4">Give that address to a planner. This one uses the addresses below.</li>
+        </ol>
+        <p><a class="button" href="https://github.com/cognizant-ai-labs/agentic-web" data-text="page.toolkit">See agentic-web on GitHub</a></p>
+      </div>
+      <div class="connect-addresses">
+        <h3 data-text="page.addresses">Addresses used in this demo</h3>
+        <ul id="addresses"></ul>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div id="girih" aria-hidden="true"></div>
+    <p data-text="page.demo">This is a demo. The hotels, flights, trains, tours and prices are DEMO data, and nothing can be booked here.</p>
+    <p data-text="page.credits">Made for the Cognizant Open Agentic Web Challenge. The typefaces are Young Serif and Instrument Sans, both under the SIL Open Font License. The photos are by Hans-Jürgen Weinhardt, Sultonbek Ikromov, Dasha Novikova and Nosirjon Saminjonov, from Unsplash.</p>
+    <p><a href="https://github.com/Muhsin2007/caravanmesh" data-text="page.source">Source code on GitHub</a></p>
+  </footer>
+</body>
+</html>

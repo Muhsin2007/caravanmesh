@@ -1,0 +1,256 @@
+{
+  "page": {
+    "skip": "Skip to the trip request",
+    "name": "CaravanMesh",
+    "headline": "Plan a trip through Uzbekistan",
+    "phrase": "Tell us when you're going and how much you want to spend. We'll ask four travel sites about hotels, trains, flights and tours in Tashkent, Samarkand and Bukhara, then plan each day around what they offer.",
+    "assistant": "Where are you going, and when?",
+    "hint": "For example: Tashkent, Samarkand and Bukhara, 5 days from 15 March, two people, about $1,200.",
+    "note": "Your messages go to the AI provider you choose above. We'll ask you before we contact any travel site. The trip itself is saved only in this browser.",
+    "agents": "The travel sites we ask",
+    "agents_intro": "These are four separate websites with their own prices and their own assistants. You can also open any of them and ask there yourself.",
+    "log": "Agent log",
+    "log_empty": "Nothing has been sent yet.",
+    "trip": "Your trip",
+    "details": "Trip details",
+    "budget": "Budget",
+    "connect": "Do you run a travel site?",
+    "connect_intro": "Planners like this one can get offers from your site too. Your site and your catalog stay yours, and you don't need a server or an account with us.",
+    "step_1": "List what you sell in one catalog file, and write a small agent that answers from it.",
+    "step_2": "Run the agentic-web toolkit on it. It's open source, and it makes the files your agent needs.",
+    "step_3": "Upload those files next to your pages. Your agent now has a public address.",
+    "step_4": "Give that address to a planner. This one uses the addresses below.",
+    "toolkit": "See agentic-web on GitHub",
+    "addresses": "Addresses used in this demo",
+    "demo": "This is a demo. The hotels, flights, trains, tours and prices are DEMO data, and nothing can be booked here.",
+    "credits": "Made for the Cognizant Open Agentic Web Challenge. The typefaces are Young Serif and Instrument Sans, both under the SIL Open Font License. The photos are by Hans-Jürgen Weinhardt, Sultonbek Ikromov, Dasha Novikova and Nosirjon Saminjonov, from Unsplash.",
+    "source": "Source code on GitHub"
+  },
+  "nav": {
+    "agents": "Travel sites",
+    "trip": "Trip",
+    "budget": "Budget",
+    "connect": "For site owners"
+  },
+  "cities": {
+    "tashkent": "Tashkent",
+    "tashkent_line": "Chorsu bazaar under its turquoise dome, and the TV tower",
+    "samarkand": "Samarkand",
+    "samarkand_line": "The Registan and its three madrasas",
+    "bukhara": "Bukhara",
+    "bukhara_line": "The Kalyan minaret and the old Ark fortress"
+  },
+  "assistant": {
+    "connecting": "Loading the assistant… If it takes too long, fill in the trip details below. They work without it.",
+    "needs_key": "To start, add a key from an AI provider in the settings below.",
+    "connected": "The assistant is ready.",
+    "demo": "Demo replies, no AI model connected",
+    "free_note": "You don't need a key: we pay for the assistant, up to a daily limit. Your messages go through our server to an AI provider, and our server doesn't keep them. We'll ask you before we contact any travel site. The trip itself is saved only in this browser.",
+    "failed": "The assistant didn't load. You can still fill in the trip details below and open the travel sites.",
+    "greeting": "Hi! Where are you going, when, and how many of you are there? Once you say yes, I'll ask the travel sites, check their prices and plan each day.",
+    "plan": "Plan my trip",
+    "one_action": "I haven't done anything yet. \"{action}\" has to be confirmed on its own, so please ask for it separately."
+  },
+  "agents": {
+    "idle": "Not asked yet",
+    "waiting": "Waiting for your answer",
+    "working": "Looking for offers",
+    "answered": "Answered",
+    "declined": "You said no, so nothing was sent",
+    "unavailable": "Didn't answer",
+    "offers": {
+      "one": "{count} offer in your trip",
+      "other": "{count} offers in your trip"
+    },
+    "show": "See the question",
+    "show_for": "See the question about {name}",
+    "opens": "{name}, {host} (opens a new tab)"
+  },
+  "scene": {
+    "declined": "{name}: not asked",
+    "unavailable": "{name}: no answer"
+  },
+  "log": {
+    "discovery": "Looking for the site's agent.",
+    "discovered": "Agent found: {network}.",
+    "discovery_failed": "We couldn't load the site's agent.",
+    "waiting": "Asked you before sending: \"{request}\"",
+    "allowed": "You said yes.",
+    "declined": "You said no, so nothing was sent.",
+    "answered": "Answered in {seconds} s.",
+    "no_answer": "No answer we could use after {seconds} s.",
+    "checked": {
+      "one": "{count} offer checked against the sites' own price lists.",
+      "other": "{count} offers checked against the sites' own price lists."
+    },
+    "rejected": {
+      "one": "{count} was left out.",
+      "other": "{count} were left out."
+    },
+    "result": "{plan} plan, {total}. {status}",
+    "kind": {
+      "discovery": "Discovery",
+      "consent": "Permission",
+      "request": "Request",
+      "answer": "Answer",
+      "check": "Check",
+      "result": "Result"
+    },
+    "here": "this page"
+  },
+  "days": {
+    "label": "Days of the trip",
+    "all": "All days",
+    "turn": "Turn the map",
+    "turn_left": "Turn left",
+    "turn_right": "Turn right",
+    "day": "Day {n}",
+    "empty": "You can plan for these three cities. Your route will show up here once there's a plan.",
+    "whole": "The whole route: {route}.",
+    "travel": "Day {n}, {date}: {from} to {to}.",
+    "stay": "Day {n}, {date}: {city}.",
+    "road_conflict": "{road}: the times don't work.",
+    "city_conflict": "{city}: the times don't work.",
+    "road_gap": "{road}: no transport yet."
+  },
+  "form": {
+    "cities": "Cities in order",
+    "stop": "Stop {n}",
+    "nights_at": "Nights at stop {n}",
+    "nights": "Nights",
+    "none": "No stop",
+    "return": "Go back to the first city at the end",
+    "start": "First day",
+    "people": "How many people",
+    "budget": "Budget, {currency}",
+    "level": "Comfort",
+    "any": "Any",
+    "interests": "What do you like?",
+    "save": "Save trip details",
+    "saved": "Saved. We've written your request in the assistant's box above. Check it and press Send.",
+    "saved_only": "Saved. Now ask the assistant to plan the trip.",
+    "need_city": "Choose at least one city.",
+    "request": "Plan my trip: {cities}, from {date}, {days}, {people}{more}.",
+    "request_budget": ", budget {budget}",
+    "request_level": ", {level} comfort",
+    "request_interests": ", interests: {interests}",
+    "request_oneway": ", one way"
+  },
+  "level": {
+    "budget": "Budget",
+    "mid-range": "Mid-range",
+    "upscale": "Upscale"
+  },
+  "interest": {
+    "history": "History",
+    "food": "Food",
+    "architecture": "Architecture",
+    "crafts": "Crafts",
+    "art": "Art",
+    "walking": "Walking"
+  },
+  "trip": {
+    "empty": "Nothing here yet. Write to the assistant above, or fill in the trip details yourself.",
+    "restored": "This is your draft from last time. ",
+    "plan": "{name} plan, {total}. {status}",
+    "edited": "{name} (edited)",
+    "needed": "We still need: {fields}.",
+    "no_plan": "Your details are saved. Ask the assistant for a plan.",
+    "no_prices": "No plan yet. We couldn't get prices from {names}. Your details are saved, so you can ask again in a minute.",
+    "status": {
+      "ok": "Everything fits.",
+      "partial": "Some parts are still missing.",
+      "conflict": "Something doesn't fit yet. See below."
+    },
+    "kind": {
+      "conflict": "Problem",
+      "gap": "Missing",
+      "note": "Note"
+    },
+    "notes": "Good to know ({count})",
+    "days": {
+      "one": "{count} day",
+      "other": "{count} days"
+    },
+    "nights": {
+      "one": "{count} night",
+      "other": "{count} nights"
+    },
+    "people": {
+      "one": "{count} person",
+      "other": "{count} people"
+    },
+    "budget": "budget {budget}",
+    "plans": "Choose a plan",
+    "day": "Day {n}, {date}",
+    "missing_leg": "No transport from {from} to {to} yet",
+    "from_nights": "From {time}, {nights}",
+    "link": "Continue on provider site",
+    "link_for": "Continue on provider site: {title}, {provider} (opens a new tab)",
+    "why": "Why this",
+    "swap": "Swap ({count})",
+    "saving": "You can save {saves} by taking \"{into}\" instead of \"{out}\". The total would be {total}. ",
+    "swap_now": "Swap it",
+    "undo": "Undo last change",
+    "delete": "Delete the draft",
+    "save": "Save this plan",
+    "saved": "Saved in this browser.",
+    "save_failed": "Your browser didn't let us save the plan.",
+    "open": "Open the saved plan",
+    "opened": "This is your saved plan. ",
+    "checked": "We compared these prices with the sites' own lists on {time}. All offers are demo data."
+  },
+  "offers": {
+    "title": "Everything the sites offered ({count})",
+    "sort": "Sort by",
+    "price": "Price",
+    "time": "Time",
+    "provider": "Site",
+    "from": "Show",
+    "all": "All sites",
+    "night": "{price} a night",
+    "in_plan": "In the plan"
+  },
+  "photos": {
+    "title": "What these places really look like",
+    "registan": "The Registan, Samarkand",
+    "bukhara": "The Kalyan minaret and the Mir-i-Arab madrasa, Bukhara",
+    "tashkent": "Chorsu bazaar, Tashkent",
+    "samarkand": "Tilya-Kori, Samarkand"
+  },
+  "category": {
+    "stay": "Hotels",
+    "flight": "Flights",
+    "train": "Trains",
+    "car": "Cars",
+    "transfer": "Transfers",
+    "experience": "Tours and food"
+  },
+  "budget": {
+    "empty": "Once there's a plan, you'll see here what it costs and whether it fits your budget.",
+    "of": "of {limit}",
+    "no_limit": "You didn't set a budget.",
+    "left": "You have {amount} left.",
+    "over": "That's {amount} over your budget.",
+    "breakdown": "Where the money goes",
+    "checks": "What we checked",
+    "result": {
+      "ok": "Fine",
+      "note": "Note",
+      "gap": "Missing",
+      "conflict": "Problem",
+      "skipped": "No budget set"
+    }
+  },
+  "check": {
+    "overlap": "Nothing overlaps or starts too late",
+    "buffer": "There's time to get from one place to the next",
+    "place": "Everything is in the city you're in that day",
+    "journey": "There's transport between the cities",
+    "stay": "There's a hotel for every night",
+    "activity": "Every tour runs on a day you're there",
+    "budget": "It's within your budget",
+    "currency": "All prices are in the same currency",
+    "data": "The prices are recent"
+  }
+}

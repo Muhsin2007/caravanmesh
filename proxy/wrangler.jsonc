@@ -1,0 +1,29 @@
+// The Worker that pays for visitors' model calls. The provider key is not here: it is the
+// secret PROVIDER_KEY, set with "wrangler secret put PROVIDER_KEY". See docs/decisions.md.
+{
+  "name": "caravanmesh-proxy",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "send_metrics": false,
+  "vars": {
+    // The addresses in config/sites.json that may call the proxy: "production" or "local".
+    "ADDRESSES": "production",
+    "PROVIDER_URL": "https://eu.api.otari.ai/api/v1/chat/completions",
+    // The model in the networks' .hocon files. A test compares them.
+    "MODEL": "alibaba/qwen3.8-flash",
+    // "on": while the provider's account cannot pay, a script answers (demo.js), and the pages
+    // show that no AI model is connected. A paid account takes over by itself. "off": visitors are asked for
+    // their own key instead.
+    "DEMO_REPLIES": "on",
+    // Model calls in one day (UTC). Planning one trip takes about 20.
+    "VISITOR_CALLS": "300",
+    "ALL_CALLS": "1500"
+  },
+  "durable_objects": { "bindings": [{ "name": "ALLOWANCE", "class_name": "Allowance" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Allowance"] }],
+  // Only what the code writes: no request addresses or headers.
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } },
+  "dev": { "ip": "127.0.0.1", "port": 8787 }
+}

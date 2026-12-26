@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "caravanmesh_planner"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

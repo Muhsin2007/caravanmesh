@@ -1,0 +1,76 @@
+{
+  "brand": "MoveAround Assistant",
+  "networks": [
+    {
+      "name": "caravanmesh_movearound",
+      "front_man": "movearound_assistant",
+      "hocon": "./caravanmesh_movearound.network.json",
+      "description": "Compares MoveAround's demo trains, private cars and transfers in Tashkent, Samarkand and Bukhara.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Which trains go from Tashkent to Samarkand on 16 March 2027 for two people?",
+        "Trains for two: Tashkent to Samarkand on 16 March, Samarkand to Bukhara on 18 March 2027.",
+        "How much is a car from Bukhara airport to a hotel on 19 March 2027 for three people?",
+        "Buy me two train tickets to Samarkand."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "caravanmesh_movearound",
+    "front_man": "movearound_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0B6A6D"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "caravanmesh_movearound",
+        "front_man": "movearound_assistant",
+        "aliases": [
+          "caravanmesh_movearound",
+          "movearound_assistant"
+        ],
+        "url": "caravanmesh_movearound"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "search_transport",
+      "get_transport_details"
+    ]
+  }
+}

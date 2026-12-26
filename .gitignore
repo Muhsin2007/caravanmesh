@@ -1,0 +1,10 @@
+.env
+.env.*
+.dev.vars*
+node_modules/
+logs/
+dist/
+.wrangler/
+# Working notes and Blender's own backups
+docs/devpost.md
+*.blend1

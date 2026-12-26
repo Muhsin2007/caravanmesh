@@ -1,0 +1,76 @@
+{
+  "brand": "AirLink Assistant",
+  "networks": [
+    {
+      "name": "caravanmesh_airlink",
+      "front_man": "airlink_assistant",
+      "hocon": "./caravanmesh_airlink.network.json",
+      "description": "Compares AirLink's demo flights between Tashkent and Bukhara, and says when a train is the better choice.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Which flights do you have from Bukhara to Tashkent on 19 March 2027 for two people?",
+        "Should I fly from Tashkent to Samarkand on 16 March 2027?",
+        "What are your baggage and cancellation rules?",
+        "Book the cheapest flight to Bukhara for me."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "caravanmesh_airlink",
+    "front_man": "airlink_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#12357A"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "caravanmesh_airlink",
+        "front_man": "airlink_assistant",
+        "aliases": [
+          "caravanmesh_airlink",
+          "airlink_assistant"
+        ],
+        "url": "caravanmesh_airlink"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "search_flights",
+      "get_flight_details"
+    ]
+  }
+}

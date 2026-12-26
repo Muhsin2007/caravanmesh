@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Experiences: tours and food in Uzbekistan (demo)</title>
+  <meta name="description" content="A demo catalog of tours, guides, food and workshops in Tashkent, Samarkand and Bukhara, with an assistant that searches it.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assistant.css">
+  <link rel="stylesheet" href="look.css">
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalog-heading">Skip to the catalog</a>
+  <main>
+    <header class="hero">
+      <h1>Local Experiences</h1>
+      <p>Walks, home dinners and craft classes with people who live in Tashkent, Samarkand and Bukhara.</p>
+    </header>
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <div id="agent-app">
+        <div class="panel desk-chat">
+          <h2 id="assistant-heading">What would you like to do?</h2>
+          <div data-ns-slot="header"></div>
+          <p id="assistant-status" role="status">Loading the assistant… You can look through the list below in the meantime.</p>
+          <div data-ns-slot="chat"></div>
+          <p class="assistant-note">Your messages and the data on this page go to the AI provider you choose in the settings.</p>
+        </div>
+        <div class="panel desk-settings" data-ns-slot="settings"></div>
+        <details class="panel" id="agent-details">
+          <summary>How this assistant works</summary>
+          <div data-ns-slot="agents"></div>
+        </details>
+      </div>
+    </section>
+    <section class="page" aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading">Things to do</h2>
+      <p class="demo">This is a demo with made-up prices. Booking and payment are not available.</p>
+      <p id="offer-note" role="status"></p>
+      <nav id="jump" aria-label="Parts of the catalog" hidden></nav>
+      <div id="catalog">Loading the catalog…</div>
+    </section>
+    <figure class="wide-photo">
+      <img src="assets/photo.webp" width="1600" height="800" alt="Painted plates on a market stall" loading="lazy">
+      <figcaption>Painted plates in Bukhara. Photo by Dmitriy Efimov on Unsplash.</figcaption>
+    </figure>
+    <div class="company">
+      <div class="picture">
+        <svg class="arch" viewBox="0 0 100 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130V56C0 30 26 16 50 0c24 16 50 30 50 56v74z"/></svg>
+        <img class="object" src="assets/object.webp" width="554" height="797" alt="">
+      </div>
+      <section class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Local Experiences</h2>
+        <p>Our hosts are guides, cooks and craftspeople. Each listing says where you meet and which languages they speak.</p>
+        <dl>
+          <div><dt>City</dt><dd>Bukhara</dd></div>
+          <div><dt>Services</dt><dd>Guided walks, private guides, home dinners and craft classes</dd></div>
+          <div><dt>Status</dt><dd>Local Experiences is a fictional company made for a demo. The cities and monuments are real, but the hosts, times, prices and terms are made up.</dd></div>
+        </dl>
+      </section>
+      <section class="panel terms" aria-labelledby="policy-heading">
+        <h2 id="policy-heading">Before you book</h2>
+        <dl id="policy"><div><dt>Loading…</dt><dd>The terms load together with the list above.</dd></div></dl>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

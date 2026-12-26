@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StayLocal: hotels in Tashkent, Samarkand and Bukhara (demo)</title>
+  <meta name="description" content="A demo catalog of small hotels in Tashkent, Samarkand and Bukhara, with an assistant that searches it.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assistant.css">
+  <link rel="stylesheet" href="look.css">
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalog-heading">Skip to the catalog</a>
+  <main>
+    <header class="hero">
+      <h1>StayLocal</h1>
+      <p>Small hotels and guesthouses in Tashkent, Samarkand and Bukhara.</p>
+    </header>
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <div id="agent-app">
+        <div class="panel desk-chat">
+          <h2 id="assistant-heading">Looking for a room?</h2>
+          <div data-ns-slot="header"></div>
+          <p id="assistant-status" role="status">Loading the assistant… You can look through the list below in the meantime.</p>
+          <div data-ns-slot="chat"></div>
+          <p class="assistant-note">Your messages and the data on this page go to the AI provider you choose in the settings.</p>
+        </div>
+        <div class="panel desk-settings" data-ns-slot="settings"></div>
+        <details class="panel" id="agent-details">
+          <summary>How this assistant works</summary>
+          <div data-ns-slot="agents"></div>
+        </details>
+      </div>
+    </section>
+    <section class="page" aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading">Where you can stay</h2>
+      <p class="demo">This is a demo with made-up prices. Booking and payment are not available.</p>
+      <p id="offer-note" role="status"></p>
+      <nav id="jump" aria-label="Parts of the catalog" hidden></nav>
+      <div id="catalog">Loading the catalog…</div>
+    </section>
+    <figure class="wide-photo">
+      <img src="assets/photo.webp" width="2000" height="1000" alt="A courtyard with wooden balconies and a blue dome behind it" loading="lazy">
+      <figcaption>A courtyard in Samarkand. Photo by Artem Bryzgalov on Unsplash.</figcaption>
+    </figure>
+    <div class="company">
+      <div class="picture">
+        <img class="object" src="assets/object.webp" width="954" height="660" alt="">
+      </div>
+      <section class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About StayLocal</h2>
+        <p>We only list small places. Every room shows its check-in time and what happens if you cancel.</p>
+        <dl>
+          <div><dt>City</dt><dd>Samarkand</dd></div>
+          <div><dt>Services</dt><dd>Rooms in small hotels and guesthouses</dd></div>
+          <div><dt>Status</dt><dd>StayLocal is a fictional company made for a demo. The cities are real, but the hotels, prices and terms are made up.</dd></div>
+        </dl>
+      </section>
+      <section class="panel terms" aria-labelledby="policy-heading">
+        <h2 id="policy-heading">Before you book</h2>
+        <dl id="policy"><div><dt>Loading…</dt><dd>The terms load together with the list above.</dd></div></dl>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

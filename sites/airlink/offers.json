@@ -1,0 +1,570 @@
+{
+  "schema_version": "1.0",
+  "provider": {
+    "id": "airlink",
+    "name": "AirLink",
+    "city": "Tashkent",
+    "about": "AirLink is a fictional company made for a demo. It lists direct flights between Tashkent and Bukhara, and says so when a train is the better choice."
+  },
+  "valid_from": "2027-01-01",
+  "valid_to": "2027-12-31",
+  "policy": {
+    "baggage": "Economy Light has a cabin bag only. Economy includes one 23 kg bag, Business two 32 kg bags.",
+    "check_in": "Be at the airport 2 hours before departure. Check-in closes 40 minutes before.",
+    "changes_and_cancellation": "Economy Light cannot be changed or refunded. Economy has one free change up to 24 hours before departure, and cancelling costs 30%. Business is free up to 3 hours before.",
+    "children": "Children pay the full fare. A child under 2 flies free on an adult's lap.",
+    "payment": "This is a demo, so you can't book or pay for anything here."
+  },
+  "advice": [
+    {
+      "between": [
+        "Tashkent",
+        "Samarkand"
+      ],
+      "reason": "We don't fly between Tashkent and Samarkand, because the train is the better choice. A fast one takes a little over 2 hours from city to city, and for a flight you'd have to be at the airport 2 hours early."
+    },
+    {
+      "between": [
+        "Samarkand",
+        "Bukhara"
+      ],
+      "reason": "We don't fly between Samarkand and Bukhara, because the train is the better choice. A fast one takes under 2 hours."
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "AL-BUK-TAS-AM-ECO",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Morning flight Bukhara to Tashkent, Economy",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 52,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:30"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "economy"
+      ],
+      "terms": "One 23 kg bag included. One free change up to 24 hours before departure. Cancelling costs 30% of the fare.",
+      "source_url": "./#AL-BUK-TAS-AM-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-BUK-TAS-AM-BUS",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Morning flight Bukhara to Tashkent, Business",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "upscale",
+      "price": {
+        "amount": 104,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:30"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "business"
+      ],
+      "terms": "Two 32 kg bags and lounge access included. Free changes and cancellation up to 3 hours before departure.",
+      "source_url": "./#AL-BUK-TAS-AM-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-BUK-TAS-MID-LGT",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Afternoon flight Bukhara to Tashkent, Economy Light",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "budget",
+      "price": {
+        "amount": 39,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "tue",
+          "wed",
+          "fri",
+          "sun"
+        ],
+        "starts": [
+          "14:10"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "economy light"
+      ],
+      "terms": "Cabin bag only. No changes or refunds.",
+      "source_url": "./#AL-BUK-TAS-MID-LGT",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-BUK-TAS-PM-LGT",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Evening flight Bukhara to Tashkent, Economy Light",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "budget",
+      "price": {
+        "amount": 41,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "18:40"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "economy light"
+      ],
+      "terms": "Cabin bag only. No changes or refunds.",
+      "source_url": "./#AL-BUK-TAS-PM-LGT",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-BUK-TAS-PM-ECO",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Evening flight Bukhara to Tashkent, Economy",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 55,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "18:40"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "economy"
+      ],
+      "terms": "One 23 kg bag included. One free change up to 24 hours before departure. Cancelling costs 30% of the fare.",
+      "source_url": "./#AL-BUK-TAS-PM-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-BUK-TAS-PM-BUS",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Evening flight Bukhara to Tashkent, Business",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "upscale",
+      "price": {
+        "amount": 108,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "18:40"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "business"
+      ],
+      "terms": "Two 32 kg bags and lounge access included. Free changes and cancellation up to 3 hours before departure.",
+      "source_url": "./#AL-BUK-TAS-PM-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-TAS-BUK-AM-LGT",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Morning flight Tashkent to Bukhara, Economy Light",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "budget",
+      "price": {
+        "amount": 41,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "07:20"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "economy light"
+      ],
+      "terms": "Cabin bag only. No changes or refunds.",
+      "source_url": "./#AL-TAS-BUK-AM-LGT",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-TAS-BUK-AM-ECO",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Morning flight Tashkent to Bukhara, Economy",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 55,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "07:20"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "economy"
+      ],
+      "terms": "One 23 kg bag included. One free change up to 24 hours before departure. Cancelling costs 30% of the fare.",
+      "source_url": "./#AL-TAS-BUK-AM-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-TAS-BUK-AM-BUS",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Morning flight Tashkent to Bukhara, Business",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "upscale",
+      "price": {
+        "amount": 108,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "07:20"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "business"
+      ],
+      "terms": "Two 32 kg bags and lounge access included. Free changes and cancellation up to 3 hours before departure.",
+      "source_url": "./#AL-TAS-BUK-AM-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-TAS-BUK-MID-LGT",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Afternoon flight Tashkent to Bukhara, Economy Light",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "budget",
+      "price": {
+        "amount": 39,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "tue",
+          "wed",
+          "fri",
+          "sun"
+        ],
+        "starts": [
+          "12:00"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "economy light"
+      ],
+      "terms": "Cabin bag only. No changes or refunds.",
+      "source_url": "./#AL-TAS-BUK-MID-LGT",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-TAS-BUK-PM-ECO",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Evening flight Tashkent to Bukhara, Economy",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 52,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "16:30"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "economy"
+      ],
+      "terms": "One 23 kg bag included. One free change up to 24 hours before departure. Cancelling costs 30% of the fare.",
+      "source_url": "./#AL-TAS-BUK-PM-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "AL-TAS-BUK-PM-BUS",
+      "provider": "airlink",
+      "category": "flight",
+      "title": "Evening flight Tashkent to Bukhara, Business",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "airport",
+      "to_point": "airport",
+      "level": "upscale",
+      "price": {
+        "amount": 104,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "16:30"
+        ]
+      },
+      "duration_min": 75,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "direct flight",
+        "business"
+      ],
+      "terms": "Two 32 kg bags and lounge access included. Free changes and cancellation up to 3 hours before departure.",
+      "source_url": "./#AL-TAS-BUK-PM-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    }
+  ]
+}

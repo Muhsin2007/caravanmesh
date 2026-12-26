@@ -1,0 +1,137 @@
+/* The page: colours, type and the first screen. trip.css has the plan and the budget. */
+@font-face { font-family: "Young Serif"; src: url("assets/fonts/YoungSerif-Regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("assets/fonts/InstrumentSans-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("assets/fonts/InstrumentSans-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+:root {
+  --cobalt: #12357a; --turquoise: #1fa3a3; --turquoise-ink: #0b6a6d; --glaze: #eaf3f2; --garnet: #b3263a;
+  --night: #0a2150; --ink: #1b1b1b; --quiet: #55585c; --line: #d9d9d6; --paper: #fff;
+  --font-text: "Instrument Sans", "Segoe UI", sans-serif;
+  --font-title: "Young Serif", Georgia, serif; /* headings and names */
+  --side: max(1.25rem, calc((100vw - 78rem) / 2));
+  --round: .5rem; --corner: .375rem; --gap: clamp(4rem, 7vw, 6.5rem);
+  /* The picture is a little lower than the window. --lead is where the request card begins. */
+  --hero: clamp(33rem, 84svh, 52rem);
+  --lead: calc(var(--hero) - 7.5rem);
+}
+/* When the visitor writes, the card rises over the picture and the chat gets room. */
+:root:has(.ns-msg.user) { --lead: clamp(18rem, 38svh, 21.5rem); --chat: max(18rem, calc(100svh - var(--lead) - 11rem)); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 var(--font-text); }
+h1, h2, h3, p, ul, ol, dl, dd, fieldset { margin: 0; padding: 0; }
+h1, h2 { font-family: var(--font-title); font-weight: 400; line-height: 1.15; }
+h2 { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem); }
+h3 { font-size: 1rem; line-height: 1.3; }
+ul, ol { list-style: none; }
+a { color: var(--cobalt); text-underline-offset: .2em; }
+summary { cursor: pointer; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--turquoise-ink); outline-offset: 3px; }
+h2:focus-visible, .ns-consent-title:focus-visible { outline-offset: 4px; }
+button, input, select { font: inherit; color: inherit; }
+main button, .assistant-review button { cursor: pointer; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 5; padding: .6rem 1rem; border-radius: var(--corner); background: #fff; }
+.skip:focus { top: 1rem; }
+
+/* Two buttons: a dark one for the main step and a thin outline for the rest. */
+.button, #trip button, #providers button, .assistant-review button, #agent-app #ns-send {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 2.875rem; padding: .5rem 1.25rem;
+  border: 1px solid #9aa3ad; border-radius: var(--corner); background: #fff; color: var(--ink); line-height: 1.25; text-decoration: none; transition: background .2s, color .2s, border-color .2s;
+}
+:is(.button, #trip button, #providers button, .assistant-review button):hover:not(:disabled) { border-color: var(--cobalt); background: var(--glaze); }
+#trip button:is(.primary, [aria-pressed="true"], [type="submit"]), .assistant-review button:not(.assistant-decline), #agent-app #ns-send { border-color: var(--cobalt); background: var(--cobalt); color: #fff; }
+:is(#trip button:is(.primary, [aria-pressed="true"], [type="submit"]), .assistant-review button:not(.assistant-decline), #agent-app #ns-send):hover:not(:disabled) { border-color: var(--ink); background: var(--ink); }
+#trip button:disabled { border-color: var(--line); background: none; color: #5d6c81; cursor: default; }
+
+/* The first screen: a picture across the window, the title on its sky, the request at its foot. */
+.hero { position: relative; height: var(--hero); overflow: hidden; background: #3b5488; color: #fff; }
+.hero-picture { position: absolute; inset: 0 0 0 auto; width: 114%; max-width: none; height: 100%; object-fit: cover; object-position: 50% 78%; }
+.hero::after { content: ""; position: absolute; inset: 0 0 auto; height: 26rem; background: linear-gradient(rgb(10 33 80 / .7), rgb(10 33 80 / .45) 55%, transparent); }
+.top, .hero-words { position: relative; z-index: 1; }
+.top { display: flex; align-items: center; gap: 2.25rem; padding: 1.5rem var(--side) 0; }
+.brand { display: flex; align-items: center; gap: .7rem; margin-right: auto; font: 400 1.25rem/1 var(--font-title); }
+.brand img { width: 2.25rem; height: 2.25rem; padding: 5px; border-radius: 50%; background: #fff; }
+.top a { padding: .6rem 0; color: #fff; text-decoration: none; }
+.top a:hover { text-decoration: underline; }
+.hero-words { padding: clamp(1.75rem, 7svh, 5rem) var(--side) 0; }
+.hero h1 { font-size: clamp(2.125rem, 1.4rem + 2.7vw, 3.75rem); }
+.hero-words p { max-width: 50rem; margin-top: 1rem; font-size: 1.125rem; line-height: 1.55; }
+.hero :focus-visible { outline-color: #fff; }
+
+.assistant { position: relative; margin-top: calc(var(--lead) - var(--hero)); padding: 0 var(--side); }
+.panel { padding: 1.25rem 1.75rem; border: 1px solid var(--line); border-radius: var(--round); background: #fff; }
+.desk-chat { padding-block: 1.5rem; box-shadow: 0 2px 6px rgb(0 0 0 / .12); }
+.desk-chat h2 { font-size: 1.5rem; }
+#assistant-hint { color: var(--quiet); }
+#assistant-status { color: var(--quiet); font-size: .8125rem; }
+.glyph { width: 1.75rem; height: 1.75rem; fill: none; stroke: currentColor; stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round; }
+.facts { max-width: 46rem; margin-top: .5rem; justify-self: start; color: var(--quiet); font-size: .9375rem; }
+
+/* The four sites: a picture with its caption under it. */
+.desk-agents { padding-top: var(--gap); }
+.desk-agents > p { max-width: 41rem; margin-top: .75rem; }
+#providers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem 1.5rem; margin: 2.25rem 0 2.5rem; }
+.agent-picture { aspect-ratio: 5 / 6; margin-bottom: 1rem; border-radius: var(--round); background: center / cover; }
+[data-site="airlink"] .agent-picture { background-image: url("assets/agent-airlink.webp"); }
+[data-site="staylocal"] .agent-picture { background-image: url("assets/agent-staylocal.webp"); }
+[data-site="movearound"] .agent-picture { background-image: url("assets/agent-movearound.webp"); }
+[data-site="experiences"] .agent-picture { background-image: url("assets/agent-experiences.webp"); }
+#providers h3 { font: 400 1.375rem/1.2 var(--font-title); }
+#providers a { display: inline-block; font-size: .9375rem; overflow-wrap: anywhere; }
+.agent-offers { margin-top: .35rem; line-height: 1.45; }
+.agent-state { margin-top: .35rem; color: var(--quiet); font-size: .9375rem; }
+#providers button { min-height: 2.5rem; margin-top: .6rem; }
+#providers :is([data-state="waiting"], [data-state="working"]) .agent-state { color: var(--cobalt); font-weight: 700; }
+#providers [data-state="answered"] .agent-state { color: var(--turquoise-ink); }
+#providers li:is([data-state="declined"], [data-state="unavailable"]) .agent-state { color: var(--garnet); font-weight: 700; }
+#providers [data-state="waiting"] .agent-picture { outline: 3px solid var(--turquoise); outline-offset: 3px; }
+
+#agent-log > summary { font-weight: 700; }
+#log-lines { max-height: 22rem; margin: .5rem 0; overflow: auto; }
+#log-lines li { display: grid; grid-template-columns: 4.5rem 6rem 1fr; gap: 0 .75rem; padding: .4rem 0; border-top: 1px solid var(--line); font-size: .875rem; }
+#log-lines p { grid-column: 2 / -1; }
+#log-lines span { overflow-wrap: anywhere; color: var(--quiet); }
+#log-lines time { font-variant-numeric: tabular-nums; }
+
+/* How to join: the Registan at night. The footer goes on in the same dark. */
+#connect { position: relative; margin-top: var(--gap); padding: clamp(4rem, 9vw, 8rem) var(--side) 4rem; background: var(--night); color: #fff; }
+#connect::before { content: ""; position: absolute; inset: 0 0 11rem; background: linear-gradient(90deg, rgb(10 33 80 / .94) 8%, rgb(10 33 80 / .74) 44%, transparent 72%), linear-gradient(transparent 72%, #0a2150 98%) 0 0 / 100% calc(100% + 2px), url("assets/registan-night.webp") right 0 bottom 2px / cover no-repeat; }
+#connect > * { position: relative; }
+.connect-words { max-width: 38rem; }
+.connect-words > * + * { margin-top: 1.25rem; }
+.connect-words ol { padding-left: 1.4em; list-style: decimal; }
+.connect-words li + li { margin-top: .6rem; }
+#connect .button { border-color: #fff; }
+.connect-addresses { margin-top: clamp(3rem, 8vw, 6rem); }
+.connect-addresses h3 { margin-bottom: 1rem; }
+#addresses { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.5rem; }
+#addresses span { display: block; }
+#addresses code { font: .8125rem/1.45 var(--font-text); overflow-wrap: anywhere; user-select: all; color: #cfe0ee; }
+#connect :focus-visible { outline-color: #fff; }
+footer { padding: 0 var(--side) 2.5rem; background: var(--night); color: #cfe0ee; font-size: .875rem; }
+footer p { margin-top: .5rem; max-width: 50rem; }
+footer a { color: inherit; }
+#girih { margin: 0 calc(-1 * var(--side)) 1.5rem; height: 58px; color: var(--turquoise); }
+#girih path { fill: none; stroke: currentColor; stroke-width: 1.2; }
+
+@media (max-width: 1100px) {
+  #providers, #addresses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  :root { --hero: clamp(33rem, 80svh, 44rem); --lead: calc(var(--hero) - 8.5rem); }
+  .hero-picture { width: 100%; object-position: 50% 100%; }
+  .hero::after { height: 100%; background: linear-gradient(rgb(10 33 80 / .72), rgb(10 33 80 / .64) 64%, transparent 92%); }
+  .top { gap: 1.1rem; padding-top: 1rem; font-size: .9375rem; }
+  .brand span, .top a:first-of-type { display: none; }
+  .hero-words { padding-top: 1.25rem; }
+  .hero-words p { margin-top: .75rem; font-size: 1.0625rem; line-height: 1.5; }
+  .panel { padding: 1.25rem; }
+  .desk-chat h2 { font-size: 1.3125rem; }
+  #addresses { grid-template-columns: minmax(0, 1fr); }
+  #providers { gap: 2rem 1rem; }
+  #connect::before { inset-block-end: 29rem; background: linear-gradient(rgb(10 33 80 / .92) 60%, rgb(10 33 80 / .2) 80%, #0a2150 98%) 0 0 / 100% calc(100% + 2px), url("assets/registan-night.webp") left 72% bottom 2px / auto 100% no-repeat; }
+  .connect-addresses { margin-top: 13rem; }
+  #log-lines li { grid-template-columns: 5rem 1fr; }
+  #log-lines :is(span, p) { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

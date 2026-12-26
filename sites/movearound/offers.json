@@ -1,0 +1,2091 @@
+{
+  "schema_version": "1.0",
+  "provider": {
+    "id": "movearound",
+    "name": "MoveAround",
+    "city": "Tashkent",
+    "about": "MoveAround is a fictional company made for a demo. It lists trains, private cars and short transfers in Tashkent, Samarkand and Bukhara."
+  },
+  "valid_from": "2027-01-01",
+  "valid_to": "2027-12-31",
+  "policy": {
+    "boarding": "Be at the station 45 minutes before a train leaves and bring your passport.",
+    "baggage": "Two bags for each person on trains. A car takes 3 large bags, a minivan 6.",
+    "changes_and_cancellation": "Trains: 80% back up to 24 hours before departure, nothing after that. Cars and transfers: free up to 24 hours before pick-up.",
+    "children": "Children count as passengers. A child under 5 travels free on a train if they don't need a seat.",
+    "payment": "This is a demo, so you can't book or pay for anything here."
+  },
+  "offers": [
+    {
+      "offer_id": "MA-TAS-SAM-0730-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Tashkent to Samarkand, economy class",
+      "from": "Tashkent",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "07:30"
+        ]
+      },
+      "duration_min": 130,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-SAM-0730-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-SAM-0730-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Tashkent to Samarkand, business class",
+      "from": "Tashkent",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 27,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "07:30"
+        ]
+      },
+      "duration_min": 130,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-SAM-0730-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-SAM-1420-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Tashkent to Samarkand, economy class",
+      "from": "Tashkent",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "14:20"
+        ]
+      },
+      "duration_min": 130,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-SAM-1420-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-SAM-1420-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Tashkent to Samarkand, business class",
+      "from": "Tashkent",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 27,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "14:20"
+        ]
+      },
+      "duration_min": 130,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-SAM-1420-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-SAM-1845-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Tashkent to Samarkand, economy class",
+      "from": "Tashkent",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 14,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "18:45"
+        ]
+      },
+      "duration_min": 130,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-SAM-1845-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-SAM-0910-STD",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Regular train Tashkent to Samarkand, seat",
+      "from": "Tashkent",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "budget",
+      "price": {
+        "amount": 8,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:10"
+        ]
+      },
+      "duration_min": 205,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "regular train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-SAM-0910-STD",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-SAM-CAR",
+      "provider": "movearound",
+      "category": "car",
+      "title": "Private car with driver, Tashkent to Samarkand",
+      "from": "Tashkent",
+      "to": "Samarkand",
+      "from_point": "city",
+      "to_point": "city",
+      "level": "upscale",
+      "price": {
+        "amount": 78,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "07:00",
+        "to": "17:00"
+      },
+      "duration_min": 290,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "door to door",
+        "driver"
+      ],
+      "terms": "Price for the vehicle, with fuel and driver. Free cancellation up to 24 hours before pick-up.",
+      "source_url": "./#MA-TAS-SAM-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-SAM-VAN",
+      "provider": "movearound",
+      "category": "car",
+      "title": "Private minivan with driver, Tashkent to Samarkand",
+      "from": "Tashkent",
+      "to": "Samarkand",
+      "from_point": "city",
+      "to_point": "city",
+      "level": "upscale",
+      "price": {
+        "amount": 110,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "07:00",
+        "to": "17:00"
+      },
+      "duration_min": 290,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "door to door",
+        "driver"
+      ],
+      "terms": "Price for the vehicle, with fuel and driver. Free cancellation up to 24 hours before pick-up.",
+      "source_url": "./#MA-TAS-SAM-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-BUK-0950-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Samarkand to Bukhara, economy class",
+      "from": "Samarkand",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 12,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:50"
+        ]
+      },
+      "duration_min": 100,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-BUK-0950-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-BUK-0950-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Samarkand to Bukhara, business class",
+      "from": "Samarkand",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 21,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:50"
+        ]
+      },
+      "duration_min": 100,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-BUK-0950-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-BUK-1640-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Samarkand to Bukhara, economy class",
+      "from": "Samarkand",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 12,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "16:40"
+        ]
+      },
+      "duration_min": 100,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-BUK-1640-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-BUK-1640-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Samarkand to Bukhara, business class",
+      "from": "Samarkand",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 21,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "16:40"
+        ]
+      },
+      "duration_min": 100,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-BUK-1640-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-BUK-1245-STD",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Regular train Samarkand to Bukhara, seat",
+      "from": "Samarkand",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "budget",
+      "price": {
+        "amount": 6,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "12:45"
+        ]
+      },
+      "duration_min": 165,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "regular train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-BUK-1245-STD",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-BUK-CAR",
+      "provider": "movearound",
+      "category": "car",
+      "title": "Private car with driver, Samarkand to Bukhara",
+      "from": "Samarkand",
+      "to": "Bukhara",
+      "from_point": "city",
+      "to_point": "city",
+      "level": "upscale",
+      "price": {
+        "amount": 68,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "07:00",
+        "to": "17:00"
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "door to door",
+        "driver"
+      ],
+      "terms": "Price for the vehicle, with fuel and driver. Free cancellation up to 24 hours before pick-up.",
+      "source_url": "./#MA-SAM-BUK-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-BUK-VAN",
+      "provider": "movearound",
+      "category": "car",
+      "title": "Private minivan with driver, Samarkand to Bukhara",
+      "from": "Samarkand",
+      "to": "Bukhara",
+      "from_point": "city",
+      "to_point": "city",
+      "level": "upscale",
+      "price": {
+        "amount": 96,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "07:00",
+        "to": "17:00"
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "door to door",
+        "driver"
+      ],
+      "terms": "Price for the vehicle, with fuel and driver. Free cancellation up to 24 hours before pick-up.",
+      "source_url": "./#MA-SAM-BUK-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-TAS-0820-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Bukhara to Tashkent, economy class",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 24,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "08:20"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-TAS-0820-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-TAS-0820-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Bukhara to Tashkent, business class",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 41,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "08:20"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-TAS-0820-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-TAS-1550-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Bukhara to Tashkent, economy class",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 24,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "15:50"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-TAS-1550-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-TAS-1550-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Bukhara to Tashkent, business class",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 41,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "15:50"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-TAS-1550-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-TAS-1015-STD",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Regular train Bukhara to Tashkent, seat",
+      "from": "Bukhara",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "budget",
+      "price": {
+        "amount": 13,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "10:15"
+        ]
+      },
+      "duration_min": 380,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "regular train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-TAS-1015-STD",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-BUK-0730-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Tashkent to Bukhara, economy class",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 24,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "07:30"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-BUK-0730-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-BUK-0730-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Tashkent to Bukhara, business class",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 41,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "07:30"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-BUK-0730-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-BUK-1420-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Tashkent to Bukhara, economy class",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 24,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "14:20"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-BUK-1420-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-BUK-1420-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Tashkent to Bukhara, business class",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 41,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "14:20"
+        ]
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-BUK-1420-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-BUK-0910-STD",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Regular train Tashkent to Bukhara, seat",
+      "from": "Tashkent",
+      "to": "Bukhara",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "budget",
+      "price": {
+        "amount": 13,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "09:10"
+        ]
+      },
+      "duration_min": 380,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "regular train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-TAS-BUK-0910-STD",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-SAM-0820-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Bukhara to Samarkand, economy class",
+      "from": "Bukhara",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 12,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "08:20"
+        ]
+      },
+      "duration_min": 100,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-SAM-0820-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-SAM-0820-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Bukhara to Samarkand, business class",
+      "from": "Bukhara",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 21,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "08:20"
+        ]
+      },
+      "duration_min": 100,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-SAM-0820-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-SAM-1550-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Bukhara to Samarkand, economy class",
+      "from": "Bukhara",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 12,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "15:50"
+        ]
+      },
+      "duration_min": 100,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-SAM-1550-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-SAM-1550-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Bukhara to Samarkand, business class",
+      "from": "Bukhara",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 21,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "15:50"
+        ]
+      },
+      "duration_min": 100,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-SAM-1550-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-SAM-1015-STD",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Regular train Bukhara to Samarkand, seat",
+      "from": "Bukhara",
+      "to": "Samarkand",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "budget",
+      "price": {
+        "amount": 6,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "10:15"
+        ]
+      },
+      "duration_min": 165,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "regular train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-BUK-SAM-1015-STD",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-SAM-CAR",
+      "provider": "movearound",
+      "category": "car",
+      "title": "Private car with driver, Bukhara to Samarkand",
+      "from": "Bukhara",
+      "to": "Samarkand",
+      "from_point": "city",
+      "to_point": "city",
+      "level": "upscale",
+      "price": {
+        "amount": 68,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "07:00",
+        "to": "17:00"
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "door to door",
+        "driver"
+      ],
+      "terms": "Price for the vehicle, with fuel and driver. Free cancellation up to 24 hours before pick-up.",
+      "source_url": "./#MA-BUK-SAM-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-SAM-VAN",
+      "provider": "movearound",
+      "category": "car",
+      "title": "Private minivan with driver, Bukhara to Samarkand",
+      "from": "Bukhara",
+      "to": "Samarkand",
+      "from_point": "city",
+      "to_point": "city",
+      "level": "upscale",
+      "price": {
+        "amount": 96,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "07:00",
+        "to": "17:00"
+      },
+      "duration_min": 240,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "door to door",
+        "driver"
+      ],
+      "terms": "Price for the vehicle, with fuel and driver. Free cancellation up to 24 hours before pick-up.",
+      "source_url": "./#MA-BUK-SAM-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-TAS-1010-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Samarkand to Tashkent, economy class",
+      "from": "Samarkand",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "10:10"
+        ]
+      },
+      "duration_min": 130,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-TAS-1010-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-TAS-1010-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Samarkand to Tashkent, business class",
+      "from": "Samarkand",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 27,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "10:10"
+        ]
+      },
+      "duration_min": 130,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-TAS-1010-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-TAS-1740-ECO",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Samarkand to Tashkent, economy class",
+      "from": "Samarkand",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "17:40"
+        ]
+      },
+      "duration_min": 130,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-TAS-1740-ECO",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-TAS-1740-BUS",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Fast train Samarkand to Tashkent, business class",
+      "from": "Samarkand",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "upscale",
+      "price": {
+        "amount": 27,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "17:40"
+        ]
+      },
+      "duration_min": 130,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "fast train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-TAS-1740-BUS",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-TAS-1310-STD",
+      "provider": "movearound",
+      "category": "train",
+      "title": "Regular train Samarkand to Tashkent, seat",
+      "from": "Samarkand",
+      "to": "Tashkent",
+      "from_point": "station",
+      "to_point": "station",
+      "level": "budget",
+      "price": {
+        "amount": 8,
+        "currency": "USD",
+        "basis": "per_person"
+      },
+      "max_guests": 8,
+      "schedule": {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "starts": [
+          "13:10"
+        ]
+      },
+      "duration_min": 205,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "regular train",
+        "city to city"
+      ],
+      "terms": "Two bags for each person. 80% back if you cancel at least 24 hours before departure, nothing after that.",
+      "source_url": "./#MA-SAM-TAS-1310-STD",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-TAS-CAR",
+      "provider": "movearound",
+      "category": "car",
+      "title": "Private car with driver, Samarkand to Tashkent",
+      "from": "Samarkand",
+      "to": "Tashkent",
+      "from_point": "city",
+      "to_point": "city",
+      "level": "upscale",
+      "price": {
+        "amount": 78,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "07:00",
+        "to": "17:00"
+      },
+      "duration_min": 290,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "door to door",
+        "driver"
+      ],
+      "terms": "Price for the vehicle, with fuel and driver. Free cancellation up to 24 hours before pick-up.",
+      "source_url": "./#MA-SAM-TAS-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-TAS-VAN",
+      "provider": "movearound",
+      "category": "car",
+      "title": "Private minivan with driver, Samarkand to Tashkent",
+      "from": "Samarkand",
+      "to": "Tashkent",
+      "from_point": "city",
+      "to_point": "city",
+      "level": "upscale",
+      "price": {
+        "amount": 110,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "07:00",
+        "to": "17:00"
+      },
+      "duration_min": 290,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "door to door",
+        "driver"
+      ],
+      "terms": "Price for the vehicle, with fuel and driver. Free cancellation up to 24 hours before pick-up.",
+      "source_url": "./#MA-SAM-TAS-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-STATION-CAR",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Car between Tashkent station and your hotel",
+      "city": "Tashkent",
+      "point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 7,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 30,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-TAS-STATION-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-STATION-VAN",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Minivan between Tashkent station and your hotel",
+      "city": "Tashkent",
+      "point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 12,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 30,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-TAS-STATION-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-AIRPORT-CAR",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Car between Tashkent airport and your hotel",
+      "city": "Tashkent",
+      "point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 8,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 30,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-TAS-AIRPORT-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-TAS-AIRPORT-VAN",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Minivan between Tashkent airport and your hotel",
+      "city": "Tashkent",
+      "point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 13,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 30,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-TAS-AIRPORT-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-STATION-CAR",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Car between Samarkand station and your hotel",
+      "city": "Samarkand",
+      "point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 5,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 20,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-SAM-STATION-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-STATION-VAN",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Minivan between Samarkand station and your hotel",
+      "city": "Samarkand",
+      "point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 9,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 20,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-SAM-STATION-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-AIRPORT-CAR",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Car between Samarkand airport and your hotel",
+      "city": "Samarkand",
+      "point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 7,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 25,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-SAM-AIRPORT-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-SAM-AIRPORT-VAN",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Minivan between Samarkand airport and your hotel",
+      "city": "Samarkand",
+      "point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 11,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 25,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-SAM-AIRPORT-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-STATION-CAR",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Car between Bukhara station and your hotel",
+      "city": "Bukhara",
+      "point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 7,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 30,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-BUK-STATION-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-STATION-VAN",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Minivan between Bukhara station and your hotel",
+      "city": "Bukhara",
+      "point": "station",
+      "level": "mid-range",
+      "price": {
+        "amount": 12,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 30,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-BUK-STATION-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-AIRPORT-CAR",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Car between Bukhara airport and your hotel",
+      "city": "Bukhara",
+      "point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 6,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 3,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 20,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-BUK-AIRPORT-CAR",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "MA-BUK-AIRPORT-VAN",
+      "provider": "movearound",
+      "category": "transfer",
+      "title": "Minivan between Bukhara airport and your hotel",
+      "city": "Bukhara",
+      "point": "airport",
+      "level": "mid-range",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "basis": "per_group"
+      },
+      "max_guests": 6,
+      "on_demand": {
+        "from": "05:00",
+        "to": "23:30"
+      },
+      "duration_min": 20,
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "meet and greet",
+        "either way"
+      ],
+      "terms": "Price for the vehicle, one way. The driver waits 45 minutes for free.",
+      "source_url": "./#MA-BUK-AIRPORT-VAN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    }
+  ]
+}

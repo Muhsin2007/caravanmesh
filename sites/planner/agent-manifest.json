@@ -1,0 +1,84 @@
+{
+  "brand": "CaravanMesh Trip Planner",
+  "networks": [
+    {
+      "name": "caravanmesh_planner",
+      "front_man": "trip_orchestrator",
+      "hocon": "./caravanmesh_planner.network.json",
+      "description": "Plans trips through Tashkent, Samarkand and Bukhara, and asks four independent sites for flights, hotels, transport and experiences after you agree.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Plan a 5-day trip for two from Tashkent to Samarkand and Bukhara, starting 15 March 2027. Budget USD 1,200. Comfortable hotels, convenient transport, history and authentic local food.",
+        "Find hotels for two adults: Tashkent 15-16 March, Samarkand 16-18 March, Bukhara 18-19 March 2027, mid-range.",
+        "Which travel sites can you ask, and what for?",
+        "Book me a flight to Paris."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://localhost:8082",
+    "http://localhost:8081",
+    "http://localhost:8083",
+    "http://localhost:8084"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the partner sites in allowed_peers, after the visitor agrees, plus page-local actions."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "caravanmesh_planner",
+    "front_man": "trip_orchestrator",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#12357A"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "caravanmesh_planner",
+        "front_man": "trip_orchestrator",
+        "aliases": [
+          "caravanmesh_planner",
+          "trip_orchestrator"
+        ],
+        "url": "caravanmesh_planner"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_trip_state",
+      "set_trip_brief",
+      "build_itinerary",
+      "swap_offer",
+      "clear_trip"
+    ]
+  }
+}

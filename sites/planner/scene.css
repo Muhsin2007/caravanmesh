@@ -1,0 +1,134 @@
+/* The route picture. Colours follow data-light, movement follows data-state. */
+@property --sky-top { syntax: "<color>"; inherits: true; initial-value: #0a2150; }
+@property --sky-middle { syntax: "<color>"; inherits: true; initial-value: #1b4080; }
+@property --sky-low { syntax: "<color>"; inherits: true; initial-value: #b99a7c; }
+.scene-frame { height: 100%; }
+.scene {
+  display: block; width: 100%; height: 100%;
+  --move: 1.6s;
+  --sky-top: #0a2150; --sky-middle: #1b4080; --sky-low: #b99a7c;
+  --sun: #f3e6c8; --moon-shade: #1a3e7d; --stars: .8;
+  --hill-0: #234a85; --hill-1: #41557a; --hill-2: #57607a; --hill-3: #4b5470;
+  --wall: #a58d6b; --wall-shade: #86745f; --shade: rgb(20 30 60 / .22);
+  --dome: #1d8089; --rib: #125f70; --tile: #1e5a86; --arch: #1b2c50; --window: #22345a;
+  --tree: #1c4152; --road: #7d7360; --ink: #f4f1e6; --object: #dfe9ea; --caravan: #12203f;
+}
+.scene[data-light="dawn"] {
+  --sky-top: #a9d3d6; --sky-middle: #e2efe9; --sky-low: #f6dfb2;
+  --sun: #fff3cf; --moon-shade: transparent; --stars: 0;
+  --hill-0: #9cc1c5; --hill-1: #dfc793; --hill-2: #d9b679; --hill-3: #cfa868;
+  --wall: #f0dcb4; --wall-shade: #d3b280; --shade: rgb(120 80 30 / .16);
+  --dome: #1fa3a3; --rib: #137c80; --tile: #2a6ca6; --arch: #3c4a6b; --window: #6d6552;
+  --tree: #3c7b6d; --road: #b48f55; --ink: #12357a; --object: #12357a; --caravan: #3f2c1c;
+}
+.scene[data-light="day"] {
+  --sky-top: #7fc0cf; --sky-middle: #cbe7e6; --sky-low: #eef6ee;
+  --sun: #fffbe9; --moon-shade: transparent; --stars: 0;
+  --hill-0: #8fb7bd; --hill-1: #e2cc99; --hill-2: #dcbc82; --hill-3: #d2ae70;
+  --wall: #f7e8c8; --wall-shade: #dabd8d; --shade: rgb(120 80 30 / .14);
+  --dome: #1fa3a3; --rib: #137c80; --tile: #2a6ca6; --arch: #3c4a6b; --window: #6d6552;
+  --tree: #3c7b6d; --road: #b48f55; --ink: #12357a; --object: #12357a; --caravan: #3f2c1c;
+}
+.scene[data-light="evening"] {
+  --sky-top: #24508f; --sky-middle: #7f97b0; --sky-low: #f0c48a;
+  --sun: #ffe2a6; --moon-shade: transparent; --stars: .25;
+  --hill-0: #4d6f98; --hill-1: #a28b70; --hill-2: #a98b60; --hill-3: #97794f;
+  --wall: #d9bd8e; --wall-shade: #b0946c; --shade: rgb(60 40 40 / .2);
+  --dome: #1b9097; --rib: #126c77; --tile: #245f94; --arch: #26365a; --window: #4a4a55;
+  --tree: #2c5c5e; --road: #8c7247; --ink: #ffffff; --object: #ffffff; --caravan: #2b1f1c;
+}
+.scene :is(path, rect, circle, stop, text) { transition: fill var(--move), stroke var(--move), stop-color var(--move), opacity var(--move); }
+.sky-top { stop-color: var(--sky-top); } .sky-middle { stop-color: var(--sky-middle); } .sky-low { stop-color: var(--sky-low); }
+.stars { fill: #fff; opacity: var(--stars); transition: opacity var(--move); }
+.sun { fill: var(--sun); } .moon-shade { fill: var(--moon-shade); }
+.hill-0 { fill: var(--hill-0); } .hill-1 { fill: var(--hill-1); } .hill-2 { fill: var(--hill-2); } .hill-3 { fill: var(--hill-3); }
+.wall { fill: var(--wall); } .wall-shade { fill: var(--wall-shade); } .shade, .shadow { fill: var(--shade); }
+.dome { fill: var(--dome); } .rib { fill: none; stroke: var(--rib); stroke-width: 1; } .finial { stroke: #d9b679; stroke-width: 1.6; }
+.tile, .band { fill: var(--tile); } .arch { fill: var(--arch); } .tree { fill: var(--tree); }
+.window { fill: var(--window); } .window[data-lit="true"] { fill: #ffd27a; }
+.scene[data-light="dusk"] .window[data-lit="true"] { stroke: rgb(255 210 122 / .35); stroke-width: 3; paint-order: stroke; }
+.scene text { font: 700 13px var(--font-text); fill: var(--ink); }
+.scene .city-name { font: 400 15px var(--font-title); paint-order: stroke; stroke: var(--hill-2); stroke-width: 3; stroke-linejoin: round; }
+.mark-back { fill: #fff; stroke: #12357a; stroke-width: .8; }
+.mark-glyph { fill: #12357a; stroke: #12357a; stroke-width: 1; }
+.mark-glyph { stroke-linejoin: round; }
+.scene .mark-count { fill: #12357a; font-size: 11px; }
+.city[data-state="conflict"] .city-name { fill: #fff; stroke: #b3263a; stroke-width: 6; }
+
+/* The roads: garnet and dashes for a problem, dots for a journey that is still missing. */
+.road path, .rail path { fill: none; stroke-linecap: round; }
+.road-bed { stroke: var(--road); stroke-width: 8; }
+.road-line { stroke: transparent; stroke-width: 3; }
+.rail-bed { stroke: var(--road); stroke-width: 5; stroke-dasharray: 1.5 6; }
+.rail-line { stroke: var(--road); stroke-width: 1.6; }
+[data-road][data-state="ok"] { stroke: #fff0bd; }
+.road-line[data-state="ok"] { filter: drop-shadow(0 0 3px #ffd97f); }
+[data-road][data-state="gap"] { stroke: var(--ink); stroke-width: 3; stroke-dasharray: 1 8; }
+[data-road][data-state="conflict"] { stroke: #b3263a; stroke-width: 5; stroke-dasharray: 11 7; stroke-linecap: butt; }
+.rail-line[data-state="ok"] { stroke-width: 2.4; }
+
+/* The caravan and the days */
+.caravan { offset-rotate: 0deg; transition: offset-distance 1.2s ease-in-out; }
+.camel { fill: var(--caravan); } .blanket { fill: #1fa3a3; } .tether { fill: none; stroke: var(--caravan); stroke-width: .8; }
+.world { transform-origin: 0 0; transition: transform 1.2s cubic-bezier(.4, 0, .2, 1); }
+.city { transition: opacity .8s; }
+.scene[data-day="true"] .city[data-focus="false"] { opacity: .55; }
+
+/* The four providers: idle is quiet, waiting pulses, working moves, answered glows. */
+.agent { transition: opacity .8s; }
+.agent[data-state="idle"] { opacity: .6; }
+.agent-fill { fill: var(--object); }
+.agent-light { fill: none; stroke: var(--window); stroke-width: 3; }
+.lamp { fill: var(--window); stroke: none; } .lantern { fill: var(--object); }
+.agent-wheel { stroke: var(--object); stroke-width: 1.6; stroke-dasharray: 4 5; }
+.agent-glow { fill: #ffd27a; opacity: 0; }
+.lantern-string { fill: none; stroke: var(--object); stroke-width: 1.2; }
+.agent:is([data-state="working"], [data-state="answered"]) :is(.lantern, .lamp) { fill: #ffd27a; }
+.agent:is([data-state="working"], [data-state="answered"]) .agent-light:not(.lamp) { stroke: #ffd27a; }
+.agent:is([data-state="working"], [data-state="answered"]) .agent-glow { opacity: .4; }
+.agent:is([data-state="declined"], [data-state="unavailable"]) { opacity: .3; }
+.scene .agent-caption { font-size: 13px; fill: #fff; paint-order: stroke; stroke: #b3263a; stroke-width: 6; stroke-linejoin: round; }
+.mover { offset-rotate: 0deg; }
+.agent-airlink .mover { offset-distance: 6%; offset-rotate: auto; }
+.agent-movearound .mover { offset-distance: 62%; offset-rotate: auto; }
+.agent-experiences .mover { offset-distance: 40%; }
+.agent[data-state="answered"].agent-airlink .mover { offset-distance: 72%; }
+.agent[data-state="waiting"] { animation: wait 1.8s ease-in-out infinite; }
+.agent[data-state="working"] .mover { animation: travel 5s ease-in-out infinite; }
+.agent-experiences[data-state="working"] .mover { animation: stroll 3s ease-in-out infinite alternate; }
+.agent[data-state="working"] .agent-glow { animation: glow 1.4s ease-in-out infinite alternate; }
+@keyframes wait { 50% { opacity: .35; } 0%, 100% { opacity: 1; } }
+@keyframes travel { 0% { offset-distance: 0%; opacity: 0; } 12%, 88% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+@keyframes stroll { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+@keyframes glow { from { opacity: .15; } to { opacity: .6; } }
+
+/* The 3D model. The map stands under it until the model has drawn its first picture. */
+.scene-3d { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(var(--sky-top), var(--sky-middle) 55%, var(--sky-low)); transition: --sky-top var(--move), --sky-middle var(--move), --sky-low var(--move); }
+[data-view="drawn"] > .scene-3d, [data-view="model"]:has(> [data-live]) > .scene-frame { visibility: hidden; }
+#scene-trip > .scene-3d:not([data-live]) { opacity: 0; }
+.scene-view, .scene-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#scene-trip .scene-canvas { cursor: grab; touch-action: pan-y; }
+#scene-trip .scene-canvas:active { cursor: grabbing; }
+.place, .place-caption { position: absolute; top: 0; left: 0; white-space: nowrap; pointer-events: none; }
+.place { display: grid; justify-items: center; gap: .2rem; transition: opacity .8s; }
+.place[data-focus="false"] { opacity: .55; }
+.place b { padding: 0 .5rem .1rem; border-radius: 1rem; background: var(--cobalt); color: #fff; font: 400 .875rem/1.5 var(--font-title); }
+.place[data-state="conflict"] b { background: var(--garnet); }
+.place-marks { display: flex; gap: .2rem; }
+.place-marks span { display: flex; align-items: center; gap: .2rem; padding: .05rem .4rem; border-radius: 1rem; background: #fff; color: var(--cobalt); font: 700 .75rem/1.5 var(--font-text); }
+.place-marks .glyph { width: .85rem; height: .85rem; stroke-width: 2; }
+.place-caption { padding: .1rem .5rem; border-radius: 3px; background: var(--garnet); color: #fff; font: 700 .8125rem/1.5 var(--font-text); }
+.place-caption:empty { display: none; }
+
+@media (max-width: 560px) {
+  .place b { padding-inline: .35rem; font-size: .8125rem; }
+  .place-marks { gap: .1rem; }
+  .place-marks span { gap: .1rem; padding-inline: .25rem; font-size: .6875rem; }
+  .place-caption { padding-inline: .35rem; font-size: .75rem; }
+}
+
+.scene[data-quality="low"], .scene[data-quality="low"] * { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .scene, .scene * { animation: none !important; transition: none !important; }
+  .agent[data-state="waiting"] { opacity: 1; }
+}

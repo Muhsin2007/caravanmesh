@@ -1,0 +1,43 @@
+{
+  "toolkit": "../agentic-web/skills/agentify-website",
+  "llm_origins": [
+    "https://api.otari.ai",
+    "https://eu.api.otari.ai",
+    "https://openrouter.ai",
+    "https://generativelanguage.googleapis.com",
+    "https://api.groq.com",
+    "https://api.openai.com",
+    "https://api.anthropic.com"
+  ],
+  "proxy": {
+    "local": "http://localhost:8787",
+    "production": "https://caravanmesh-proxy.caravanmesh.workers.dev"
+  },
+  "sites": {
+    "planner": {
+      "network": "caravanmesh_planner",
+      "local": "http://127.0.0.1:8080",
+      "production": "https://caravanmesh-planner.pages.dev"
+    },
+    "airlink": {
+      "network": "caravanmesh_airlink",
+      "local": "http://localhost:8082",
+      "production": "https://caravanmesh-airlink.pages.dev"
+    },
+    "staylocal": {
+      "network": "caravanmesh_staylocal",
+      "local": "http://localhost:8081",
+      "production": "https://caravanmesh-staylocal.pages.dev"
+    },
+    "movearound": {
+      "network": "caravanmesh_movearound",
+      "local": "http://localhost:8083",
+      "production": "https://caravanmesh-movearound.pages.dev"
+    },
+    "experiences": {
+      "network": "caravanmesh_experiences",
+      "local": "http://localhost:8084",
+      "production": "https://caravanmesh-experiences.pages.dev"
+    }
+  }
+}

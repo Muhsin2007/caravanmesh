@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "caravanmesh_movearound",
+      "front_man": "movearound_assistant",
+      "aliases": [
+        "caravanmesh_movearound",
+        "movearound_assistant"
+      ],
+      "url": "caravanmesh_movearound"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

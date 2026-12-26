@@ -1,0 +1,126 @@
+/* The trip next to its map, the form, the offers, and the budget with its checks. */
+/* The caravan at dawn opens this part, from edge to edge, with the heading on its sky. */
+#trip { position: relative; margin-top: var(--gap); padding: 0 var(--side); }
+#trip::before { content: ""; position: absolute; inset: 0 0 auto; height: clamp(22rem, 36vw, 36rem); background: linear-gradient(rgb(255 240 214 / .55), transparent 45%), url("assets/caravan-dawn.webp") 78% 100% / cover no-repeat; }
+#trip > * { position: relative; }
+#trip > h2 { padding-top: clamp(2rem, 4vw, 3.5rem); color: var(--night); }
+#trip-status { max-width: 30rem; min-height: 3.2em; margin: .5rem 0 clamp(14.5rem, 27vw, 27rem); color: var(--night); text-wrap: pretty; }
+
+/* The three cities, tall pictures with the name at the foot. They leave when there is a trip. */
+.cities { display: grid; grid-template-columns: 5fr 4fr 4fr; gap: 1rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.cities li { display: grid; align-content: end; min-height: clamp(20rem, 36vw, 30rem); padding: 1.25rem 1.5rem; border-radius: var(--round); background: linear-gradient(transparent 55%, rgb(8 24 60 / .82) 86%), var(--picture) center / cover; color: #fff; }
+.city-tashkent { --picture: url("assets/tashkent.webp"); }
+.city-samarkand { --picture: url("assets/samarkand.webp"); }
+.city-bukhara { --picture: url("assets/bukhara.webp"); }
+.cities h3 { font: 400 1.625rem/1.2 var(--font-title); }
+.cities p { margin-top: .3rem; line-height: 1.4; }
+/* Photos of the same places. In a plan, each city's photo stands at the day of arrival instead. */
+.places { margin-bottom: clamp(3rem, 6vw, 5rem); }
+.places > h3 { margin-bottom: 1.25rem; font: 400 1.625rem/1.2 var(--font-title); }
+.places-grid { display: grid; grid-template: repeat(2, clamp(14rem, 23vw, 19rem)) / 7fr 3fr 2.4fr; gap: 1.25rem 1rem; }
+.places figure { display: grid; grid-template-rows: minmax(0, 1fr) auto; min-width: 0; margin: 0; }
+.places img { display: block; width: 100%; height: 100%; border-radius: var(--round); object-fit: cover; }
+.places figcaption { margin-top: .5rem; color: var(--quiet); font-size: .9375rem; line-height: 1.35; }
+.place-registan { grid-row: 1 / 3; }
+.place-bukhara { grid-column: 2 / 4; }
+.place-bukhara img { object-position: 50% 0; }
+.day-photo { display: block; width: 100%; height: clamp(10rem, 20vw, 15rem); margin-bottom: 1rem; border-radius: var(--round); object-fit: cover; }
+#trip:has(.trip-brief) :is(.cities, .places) { display: none; }
+.trip-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.trip-map { position: sticky; top: 1rem; }
+#scene-trip { position: relative; height: min(40rem, calc(100svh - 11rem)); min-height: 19rem; border-radius: var(--round); overflow: hidden; }
+.day-buttons { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .75rem; }
+#trip .day-buttons button { padding-inline: 1rem; }
+#day-note { margin-top: .75rem; color: var(--quiet); }
+.trip-plan { min-width: 0; }
+
+#trip :is(select, input:not([type="checkbox"])) { min-height: 3rem; padding: .5rem .9rem; border: 1px solid #7f868e; border-radius: var(--corner); background: #fff; transition: border-color .2s, background .2s; }
+#trip :is(select, input):hover { border-color: var(--cobalt); background-color: #f1f8f8; }
+#trip select:not([multiple]) { appearance: none; padding-right: 2.5rem; background: #fff url("assets/chevron.svg") right .9rem center / .8rem no-repeat; }
+#trip h3 { overflow-wrap: anywhere; }
+
+#trip-details:has(+ #trip-body > *) { margin-bottom: 1rem; border-bottom: 1px solid var(--line); }
+#trip-details > summary, .offers > summary { padding: .5rem 0; font: 400 1.375rem/1.3 var(--font-title); }
+#trip-form { display: grid; gap: 1.1rem; padding: .5rem 0; }
+#trip-form fieldset { min-width: 0; border: 0; }
+#trip-form legend { margin-bottom: .4rem; padding: 0; font-weight: 700; }
+#trip-form label > span { display: block; font-size: .875rem; color: var(--quiet); }
+#trip-form :is(select, input:not([type="checkbox"])) { width: 100%; }
+.stop { display: grid; grid-template-columns: minmax(0, 1fr) 6rem; gap: .75rem; margin-bottom: .6rem; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .75rem; }
+.checks { display: flex; flex-wrap: wrap; gap: .5rem; }
+.check { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: 0 1rem; border: 1px solid #9aa3ad; border-radius: var(--corner); cursor: pointer; transition: border-color .2s, background .2s; }
+.check:hover { border-color: var(--cobalt); }
+.check:has(:checked) { border-color: var(--turquoise-ink); background: #e0f1f0; }
+.check:has(:focus-visible) { outline: 3px solid var(--turquoise-ink); outline-offset: 2px; }
+.check input:focus-visible { outline: none; }
+#trip-form .check > span { color: var(--ink); font-size: 1rem; }
+.check input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--cobalt); }
+#trip-form button { justify-self: start; }
+.form-message[data-ok="false"] { color: var(--garnet); font-weight: 700; }
+
+.trip-brief { color: var(--quiet); }
+.trip-variants, .trip-controls { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+#trip .trip-variants button { flex: 1 1 9rem; display: block; padding: .7rem 1rem; text-align: left; }
+.trip-variants span { display: block; font-size: .875rem; }
+.trip-variants strong { font-size: 1.125rem; }
+.trip-controls p { flex-basis: 100%; color: var(--quiet); font-size: .875rem; }
+.trip-issues { margin: 1rem 0; }
+.trip-issues li { padding: .35rem 0; }
+.trip-issues li[data-kind="conflict"] { padding: .5rem .75rem; border-radius: var(--corner); background: #fbeef0; box-shadow: inset 0 0 0 1px var(--garnet); }
+.trip-issues li[data-kind="conflict"] strong { color: var(--garnet); }
+#trip-body section { margin-top: 1.75rem; }
+#trip-body section > h3 { padding-bottom: .6rem; font: 400 1.375rem/1.2 var(--font-title); }
+.trip-items > li { display: grid; grid-template-columns: 6.75rem minmax(0, 1fr); gap: .25rem 1rem; padding: .85rem 0; border-top: 1px solid var(--line); }
+.item-time, .item-price, .offer-time, .offer-price { font-variant-numeric: tabular-nums; }
+.item-time { color: var(--quiet); }
+.item-title { display: flex; justify-content: space-between; gap: 1rem; }
+.item-price { flex: none; font-weight: 700; }
+.item-source { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .5rem; font-size: .9375rem; }
+.item-source .glyph { width: 1.1rem; height: 1.1rem; color: var(--turquoise-ink); }
+.item-missing { color: var(--garnet); font-weight: 700; }
+.demo { padding: 0 .35rem; border: 1px solid currentColor; border-radius: 3px; color: var(--quiet); font-size: .75rem; line-height: 1.4; }
+.trip-items details { font-size: .9375rem; }
+.trip-items summary { width: max-content; padding: .3rem 0; color: var(--cobalt); }
+.trip-items details li { margin: .4rem 0; }
+
+.offers { margin-top: 2rem; border-top: 1px solid var(--line); }
+.offer-tools { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: .25rem 0 .75rem; }
+.offers li { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr) auto; gap: .75rem; padding: .6rem 0; border-top: 1px solid var(--line); }
+.offers small { display: block; font-size: .8125rem; color: var(--quiet); }
+.offer-price { font-weight: 700; text-align: right; }
+
+#budget { margin-top: var(--gap); padding: 0 var(--side); }
+#budget-body:has(> p) { max-width: 34rem; margin-top: .75rem; }
+#budget-body:not(:has(> p)) { display: grid; grid-template-rows: auto 1fr; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 4vw, 3.5rem); margin-top: 1.5rem; }
+.budget-sum { grid-column: 1 / 6; } .budget-parts { grid-column: 1 / 6; } .budget-checks { grid-column: 6 / -1; grid-row: 1 / 3; }
+.budget-total strong { margin-right: .2em; font: 400 2.75rem/1.2 var(--font-title); }
+.budget-bar { appearance: none; display: block; width: 100%; height: .5rem; margin: .6rem 0; border: 0; border-radius: 2px; background: var(--line); }
+.budget-bar::-webkit-meter-bar { height: 100%; border: 0; border-radius: 2px; background: var(--line); }
+.budget-bar::-webkit-meter-optimum-value { background: var(--cobalt); border-radius: 2px; }
+.budget-bar::-moz-meter-bar { background: var(--cobalt); }
+[data-over="true"] .budget-bar::-webkit-meter-optimum-value { background: var(--garnet); }
+[data-over="true"] .budget-bar::-moz-meter-bar { background: var(--garnet); }
+.budget-sum[data-over="true"] { color: var(--garnet); }
+[data-over="true"] > p:last-child { font-weight: 700; }
+#budget h3 { margin-bottom: .6rem; font-size: 1.125rem; }
+.budget-parts dl > div, .budget-checks li { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding: .5rem 0; border-top: 1px solid var(--line); }
+.budget-parts dd { font-variant-numeric: tabular-nums; font-weight: 700; }
+.budget-checks li > p { grid-column: 1 / -1; color: var(--quiet); font-size: .9375rem; }
+.budget-checks [data-result="ok"] strong { color: var(--turquoise-ink); }
+.budget-checks :is([data-result="gap"], [data-result="conflict"]) strong { color: var(--garnet); }
+
+@media (max-width: 900px) {
+  .places-grid { grid-template: 24rem 20rem 17rem / 3fr 2fr; }
+  .place-registan, .place-bukhara { grid-area: auto / 1 / auto / 3; }
+  .trip-grid { grid-template-columns: minmax(0, 1fr); }
+  .trip-map { position: relative; top: 0; }
+  #scene-trip { height: 24rem; }
+  .budget-sum, .budget-parts, .budget-checks { grid-column: 1 / -1; grid-row: auto; }
+}
+@media (max-width: 520px) {
+  .cities { grid-template-columns: minmax(0, 1fr); }
+  .places-grid { grid-template: repeat(4, 16rem) / minmax(0, 1fr); }
+  .place-registan, .place-bukhara { grid-column: 1; }
+  .trip-items > li { grid-template-columns: minmax(0, 1fr); }
+}

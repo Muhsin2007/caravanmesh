@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0",
+  "provider": {
+    "id": "staylocal",
+    "name": "StayLocal",
+    "city": "Samarkand",
+    "about": "StayLocal is a fictional company made for a demo. It lists small hotels and guesthouses in Tashkent, Samarkand and Bukhara."
+  },
+  "valid_from": "2027-01-01",
+  "valid_to": "2027-12-31",
+  "policy": {
+    "check_in": "Check-in and check-out times are listed with each room. Hotels keep your luggage for free before check-in.",
+    "cancellation": "Free up to 48 hours before check-in. After that you pay for the first night.",
+    "children": "Children count as guests. A cot for a child under 3 is free.",
+    "payment": "This is a demo, so you can't book or pay for anything here."
+  },
+  "offers": [
+    {
+      "offer_id": "SL-TAS-QUINCE-DBL",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Quince Court Hotel",
+      "room": "Double room",
+      "city": "Tashkent",
+      "level": "mid-range",
+      "price": {
+        "amount": 58,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 2,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "near metro",
+        "quiet courtyard"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-TAS-QUINCE-DBL",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-TAS-POPLARS-DLX",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Nine Poplars Hotel",
+      "room": "Deluxe double room",
+      "city": "Tashkent",
+      "level": "upscale",
+      "price": {
+        "amount": 92,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 2,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "pool",
+        "city centre"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-TAS-POPLARS-DLX",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-TAS-KITE-TWN",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Paper Kite Rooms",
+      "room": "Twin room",
+      "city": "Tashkent",
+      "level": "budget",
+      "price": {
+        "amount": 34,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 2,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "near railway station"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-TAS-KITE-TWN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-TAS-QUINCE-FAM",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Quince Court Hotel",
+      "room": "Family room",
+      "city": "Tashkent",
+      "level": "mid-range",
+      "price": {
+        "amount": 84,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 4,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "near metro",
+        "family"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-TAS-QUINCE-FAM",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-SAM-SAFFRON-DBL",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Saffron Gate House",
+      "room": "Double room",
+      "city": "Samarkand",
+      "level": "mid-range",
+      "price": {
+        "amount": 62,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 2,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "walk to Registan",
+        "traditional house"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-SAM-SAFFRON-DBL",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-SAM-LEDGER-DLX",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Star Ledger Hotel",
+      "room": "Deluxe double room",
+      "city": "Samarkand",
+      "level": "upscale",
+      "price": {
+        "amount": 98,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 2,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "roof terrace",
+        "spa"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-SAM-LEDGER-DLX",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-SAM-ORCHARD-TWN",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Old Orchard Guesthouse",
+      "room": "Twin room",
+      "city": "Samarkand",
+      "level": "budget",
+      "price": {
+        "amount": 36,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 2,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "garden",
+        "home cooking"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-SAM-ORCHARD-TWN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-SAM-SAFFRON-FAM",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Saffron Gate House",
+      "room": "Family room",
+      "city": "Samarkand",
+      "level": "mid-range",
+      "price": {
+        "amount": 88,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 4,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "walk to Registan",
+        "family"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-SAM-SAFFRON-FAM",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-BUK-HERON-DBL",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Copper Heron House",
+      "room": "Double room",
+      "city": "Bukhara",
+      "level": "mid-range",
+      "price": {
+        "amount": 60,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 2,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "walk to Lyabi-Hauz",
+        "traditional house"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-BUK-HERON-DBL",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-BUK-MULBERRY-DLX",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Mulberry Well Hotel",
+      "room": "Deluxe double room",
+      "city": "Bukhara",
+      "level": "upscale",
+      "price": {
+        "amount": 95,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 2,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "old town",
+        "courtyard restaurant"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-BUK-MULBERRY-DLX",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-BUK-STORKS-TWN",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Two Storks Guesthouse",
+      "room": "Twin room",
+      "city": "Bukhara",
+      "level": "budget",
+      "price": {
+        "amount": 32,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 2,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "old town",
+        "home cooking"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-BUK-STORKS-TWN",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    },
+    {
+      "offer_id": "SL-BUK-HERON-FAM",
+      "provider": "staylocal",
+      "category": "stay",
+      "title": "Copper Heron House",
+      "room": "Family room",
+      "city": "Bukhara",
+      "level": "mid-range",
+      "price": {
+        "amount": 86,
+        "currency": "USD",
+        "basis": "per_room_per_night"
+      },
+      "max_guests": 4,
+      "check_in_from": "14:00",
+      "check_out_until": "12:00",
+      "languages": [
+        "en",
+        "ru",
+        "uz"
+      ],
+      "tags": [
+        "walk to Lyabi-Hauz",
+        "family"
+      ],
+      "terms": "Free cancellation up to 48 hours before check-in. Breakfast included.",
+      "source_url": "./#SL-BUK-HERON-FAM",
+      "last_updated": "2026-12-24",
+      "data_status": "DEMO"
+    }
+  ]
+}

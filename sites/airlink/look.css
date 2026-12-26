@@ -1,0 +1,10 @@
+/* AirLink: a morning sky with the plane in it, bold plain type and the flights as a list. */
+:root { --accent: #12357a; --accent-ink: #12357a; --hero: #d3e6e8; --hero-ink: #12357a; --view: 60% 100%; --view-small: 72% 100%; }
+.object { max-height: 20rem; }
+.group { gap: 0; }
+.group h3 { margin-bottom: 1rem; }
+.offer { border-width: 1px 0 0; border-radius: 0; }
+.offer:last-child { border-bottom-width: 1px; }
+.offer > * { padding-inline: 0; }
+.offer > :not(:last-child) { padding-right: 1.75rem; }
+.offer.linked > .notice { padding-inline: 1rem; border-radius: 0; }
